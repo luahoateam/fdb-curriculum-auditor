@@ -1,0 +1,778 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hà N?i, nam
+
+
+M?C L?C
+PH?N I.  GI?I THI?U CHUNG V? CHUONG TRÌNH ÐÀO T?O
+1. M?t s? thông tin v? chuong trình dào t?o	3
+2.  M?c tiêu c?a chuong trình dào t?o	3
+2.1. M?c tiêu chung	3
+2.2 M?c tiêu c? th?	4
+3.  Thông tin tuyê?n sinh chuong trình d?i h?c	4
+4. Thông tin tuy?n sinh th?c si ngành Công ngh? tài chính và Kinh doanh s? (FDB)	6
+PH?N II: CHU?N Ð?U RA C?A CHUONG TRÌNH ÐÀO T?O	9
+A. Chu?n d?u ra	9
+1. Ð?i v?i ngu?i h?c hoàn thành CTÐT d?i h?c	9
+a) V? ki?n th?c	9
+b) V? ki nang	9
+c) V? m?c t? ch? và trách nhi?m	10
+2. N?u hoàn thành CTÐT th?c si, ngu?i h?c có thêm các chu?n d?u ra	10
+a) V? ki?n th?c:	10
+b) V? ki nang:	10
+c) Nang l?c t? ch? và trách nhi?m:	10
+3. Kh? nang h?c t?p, nâng cao trình d? sau khi t?t nghi?p	12
+B. Ma tr?n chu?n d?u ra	13
+PH?N III: N?I DUNG CHUONG TRÌNH ÐÀO T?O	24
+1. Tóm t?t yêu c?u chuong trình dào t?o	24
+2. Khung chuong trình dào t?o	25
+3. Danh m?c tài li?u tham kh?o	37
+4. Ð?i ngu cán b? gi?ng d?y	66
+5. Hu?ng d?n th?c hi?n chuong trình dào t?o	90
+6. So sánh v?i m?t chuong trình dào t?o tiên ti?n c?a nu?c ngoài	93
+6.1 Gi?i thi?u v? chuong trình du?c s? d?ng d? xây d?ng chuong trình	93
+6.2. B?ng so sánh chuong trình dào t?o 	84
+7. Tóm t?t n?i dung h?c ph?n	96
+
+
+
+Ð?I H?C QU?C GIA HÀ N?IC?NG HOÀ XÃ H?I CH? NGHIA VI?T NAMTRU?NG QU?C T?Ð?c l?p - T? do - H?nh phúc
+CHUONG TRÌNH ÐÀO T?O
+(Ban hành theo Quy?t d?nh s? ..../QÐ-ÐHQGHN..... ngày ... tháng ... nam 2026 c?a Giám d?c Ð?i h?c Qu?c gia Hà N?i)      
+CHUYÊN NGÀNH:CÔNG NGH? TÀI CHÍNH VÀ KINH DOANH S?MÃ S?:8340201
+PH?N I: GI?I THI?U CHUNG V? CHUONG TRÌNH ÐÀO T?O
+      1. M?t s? thông tin v? chuong trình dào t?o 
+- Tên ngành dào t?o: 
+      + Ti?ng Vi?t: Công ngh? tài chính và Kinh doanh s?
+      + Ti?ng Anh: Fintech and Digital business 
+- Mã s? ngành dào t?o: 7340205
+- Trình d? dào t?o: Ð?i h?c
+- Danh hi?u t?t nghi?p: C? nhân
+- Ngôn ng? dào t?o: Ti?ng Vi?t + Ti?ng Anh
+- Th?i gian dào t?o: 4 nam 
+- Tên van b?ng sau t?t nghi?p: C? nhân ngành Công ngh? tài chính và Kinh doanh s? (Bachelor in Fintech and Digital Business) (khi hoàn thành chuong trình dào t?o d?i h?c)
+      2.  M?c tiêu c?a chuong trình dào t?o
+      2.1. M?c tiêu chung
+      a) Ðào t?o nhân l?c ch?t lu?ng cao, t?o ra tri th?c ph?c v? yêu c?u phát tri?n kinh t? xã h?i và h?i nh?p qu?c t?;
+      b) Ðào t?o nh?ng c? nhân, th?c si có ph?m ch?t chính tr? d?o d?c t?t; có ki?n th?c co s? và chuyên môn v?ng vàng; có trình d? chuyên môn sâu v? linh v?c tài chính ngân hàng trong b?i c?nh k? nguyên s?, có ki?n th?c c?p nh?t và am hi?u v? công ngh? m?i ?ng d?ng trong linh v?c tài chính, dáp ?ng nhu c?u c?a các t? ch?c tài chính trong b?i c?nh phát tri?n kinh t? s? và cu?c cách m?ng công nghi?p 4.0;
+      c) Ða d?ng hóa mô hình dào t?o trong ÐHQGHN;
+      d) Ðóng góp nâng cao ch? s? qu?c t? hóa các ho?t d?ng c?a ÐHQGHN.
+      2.2 M?c tiêu c? th?
+     Chuong trình dào t?o (CTÐT) d?i h?c Công ngh? tài chính và Kinh doanh s? nh?m dào t?o du?c các c? nhân v?i các ki?n th?c và ki nang sau dây:
+     - V? m?t ki?n th?c, CTÐT cung c?p cho ngu?i h?c các ki?n th?c chuyên môn kinh t?, kinh doanh, tài chính cùng v?i các ki?n th?c khoa h?c t? nhiên và xã h?i trong k? nguyên s?. Bên c?nh dó, sinh viên cung du?c trang b? các ki?n th?c v? công ngh?, khoa h?c máy tính, khoa h?c d? li?u, công c? toán h?c và th?ng kê ?ng d?ng trong linh v?c tài chính d? ngu?i h?c có ki?n th?c toàn di?n và chuyên sâu v? tài chính-ngân hàng và công ngh?. 
+     - V? ki nang, ngu?i h?c s? du?c trang b? d?y d? các ki nang c?n thi?t và thái d? làm vi?c d? d? nang l?c làm vi?c và thích ?ng v?i môi tru?ng thay d?i nhanh chóng c?a các t? ch?c tài chính, t? ch?c công ngh? tài chính và các phuong th?c kinh doanh trong d?a vào n?n t?ng công ngh? s?.
+     - Có kh? nang giao ti?p xã h?i, làm vi?c h?p tác, làm vi?c nhóm và làm vi?c trong m?t t? ch?c qu?c t?; có kh? nang v?n d?ng các ki?n th?c, ki nang và kinh nghi?m d? gi?i quy?t các tình hu?ng co b?n phát sinh trong cu?c s?ng.
+     - Có kh? nang nghiên c?u khoa h?c d? ti?p t?c h?c t?p và nghiên c?u ? các b?c dào t?o chuyên sâu hon n?a ? trong và ngoài nu?c.
+     - Có trình d? ti?ng Anh chuyên ngành t?t, có th? giao ti?p, la`m viê?c v?i các chuyên gia, d?ng nghi?p nu?c ngoài.
+3.  Thông tin tuyê?n sinh chuong trình d?i h?c (Phòng TT & TS -BP.TS SÐH)
+     Thông tin tuy?n sinh theo Quy ch? tuy?n sinh, d? án tuy?n sinh du?c ÐHQGHN phê duy?t và hu?ng d?n tuy?n sinh d?i h?c hàng nam c?a B? Giáo d?c và Ðào t?o và ÐHQGHN, d? ki?n nhu sau:
+     3.1. Hình th?c tuy?n sinh 
+      Th?c hi?n tuy?n sinh theo phuong th?c xét tuy?n, c? th? nhu sau:
+3.1.1. Xét tuy?n th?ng và uu tiên xét tuy?n theo theo quy d?nh c?a BGDÐT và quy d?nh c?a ÐHQGHN;
+3.1.2. Xét tuy?n theo k?t qu? k? thi t?t nghi?p trung h?c ph? thông (THPT);
+3.1.3. Xét tuy?n theo k?t qu? k? thi Ðánh giá nang l?c (ÐGNL) do ÐHQGHN t? ch?c;
+3.1.4. Xét tuy?n ch?ng ch? ti?ng Anh qu?c t? k?t h?p: (1) K?t qu? h?c t?p b?c THPT và ph?ng v?n; (2) K?t qu? k? thi ÐGNL c?a ÐHQGHN; (3) K?t qu? thi t?t nghi?p THPT hàng nam;
+3.1.5. Xét tuy?n các phuong th?c khác:
+      + Xét tuy?n theo k?t qu? thi ÐGNL c?a ÐHQG-HCM;
+      + Xét tuy?n các ch?ng ch? qu?c t?, k?t qu? các kì thi chu?n hóa, bao g?m: (1) Ch?ng ch? qu?c t? c?a Trung tâm Kh?o thí Ð?i h?c Cambridge, Anh (A-Level);  (2) K?t qu? kì thi chu?n hóa SAT (Scholastic Assessment Test, Hoa K?); (3) K?t qu? k? thi chu?n hóa ACT (American College Testing); B?ng Tú tài qu?c t? (IB);
+      + Xét tuy?n thí sinh qu?c t? dáp ?ng các yêu c?u theo quy d?nh c?a ÐHQGHN và BGDÐT.
+3.1.6. Các t? h?p xét tuy?n:
+      D? ki?n g?m Toán, V?t lí, Hóa (kh?i A00); Toán, V?t lí, Ti?ng Anh (kh?i A01), Toán, Van, Ti?ng Anh (kh?i D01); Toán, Van, Ti?ng Pháp (Kh?i D03); Toán, Van, Ti?ng Nh?t (kh?i D06); Toán, Hóa h?c, Ti?ng Anh (kh?i D07); Toán, Hóa h?c, Ti?ng Nh?t (D23); Toán, Hóa h?c, Ti?ng Pháp (D24) (có th? di?u ch?nh theo Ð? án tuy?n sinh hàng nam du?c ÐHQGHN phê duy?t).
+     3.2. Ð?i tu?ng tuy?n sinh
+      Theo quy d?nh chung c?a B? Giáo d?c và Ðào t?o (BGDÐT), bao g?m:
+      - Thí sinh dã du?c công nh?n t?t nghi?p trung h?c ph? thông (THPT) c?a Vi?t Nam ho?c có b?ng t?t nghi?p c?a nu?c ngoài du?c công nh?n trình d? tuong duong; 
+      - Thí sinh dã có b?ng t?t nghi?p trung c?p ngành ngh? thu?c cùng nhóm ngành d? tuy?n và dã hoàn thành d? yêu c?u kh?i lu?ng ki?n th?c van hóa c?p THPT theo quy d?nh c?a pháp lu?t;
+      - Thí sinh (tr? d?i tu?ng xét tuy?n theo các phuong th?c Xét tuy?n theo ch?ng ch? qu?c t? c?a Trung tâm Kh?o thí Ð?i h?c Cambridge, Vuong qu?c Anh (A-Level) và Xét tuy?n thí sinh qu?c t? ? m?c 5.2 d?n 5.6 t?i Ph? l?c 5) có k?t qu? môn Ngo?i ng? (ti?ng Anh/ti?ng Pháp/ti?ng Nh?t) c?a k? thi t?t nghi?p THPT d?t t?i thi?u 6,0 di?m theo thang di?m 10 ho?c có k?t qu? h?c t?p t?ng k? (6 h?c k?) môn Ngo?i ng? (ti?ng Anh/ti?ng Pháp/ti?ng Nh?t) b?c THPT d?t t?i thi?u 7,0 di?m ho?c s? d?ng các ch?ng ch? ngo?i ng? qu?c t? tuong duong theo quy d?nh t?i Quy ch? thi t?t nghi?p THPT hi?n hành; 
+      - Có d? s?c kho? d? h?c t?p theo quy d?nh hi?n hành;
+      - Có d? thông tin cá nhân, h? so d? tuy?n theo quy d?nh.
+     3.3. D? ki?n quy mô tuy?n sinh
+     Th?c hi?n theo ch? tiêu tuy?n sinh du?c ÐHQGHN phê duy?t h?ng nam.
+     3.4. Yêu c?u v? trình d? ngo?i ng?
+      - Sinh viên chua d?t trình d? ti?ng Anh theo yêu c?u s? ph?i tham gia h?c h?c ph?n ti?ng Anh B1 và Chuong trình dào t?o Ti?ng Anh d? b? c?a Tru?ng Qu?c t? (cùng v?i m?t s? h?c ph?n thu?c kh?i ki?n th?c chung) trong nam h?c th? nh?t.
+      - Sinh viên t? tích luy Ti?ng Anh B2 và ph?i d?t trình d? ti?ng Anh B2 theo khung tham chi?u trình d? ngôn ng? chung c?a Châu Âu (tuong duong b?c trình d? b?c 4 theo Khung nang l?c ngo?i ng? 6 b?c dùng cho Vi?t Nam) ho?c hoàn thành chuong trình ti?ng Anh d? b? sau khi k?t thúc nam th? 2.
+     3.5. Chính sách uu tiên trong tuy?n sinh và tuy?n th?ng
+     Chính sách tuy?n th?ng và uu tiên xét tuy?n du?c th?c hi?n theo quy d?nh c?a B? GDÐT và c?a ÐHQGHN (c? th? theo Ð? án tuy?n sinh du?c phê duy?t hàng nam).
+		
+
+
+      PH?N II: CHU?N Ð?U RA C?A CHUONG TRÌNH ÐÀO T?O
+      A. Chu?n d?u ra
+      1. Ð?i v?i ngu?i h?c hoàn thành CTÐT d?i h?c
+      a) V? ki?n th?c
+     CÐR1: V?n d?ng du?c ki?n th?c co b?n v? khoa h?c xã h?i, chính tr? và pháp lu?t trong h?c t?p và th?c ti?n, bao g?m các n?i dung c?t lõi nhu nguyên lý Ch? nghia Mác - Lênin, du?ng l?i và chính sách c?a Ð?ng C?ng s?n Vi?t Nam, tu tu?ng H? Chí Minh, ki?n th?c qu?c phòng - an ninh, rèn luy?n th? ch?t.
+     CÐR2: Ki?n th?c d?i cuong v? khoa h?c t? nhiên, khoa h?c xã hô?i; ki?n th?c n?n t?ng co b?n v? kinh t?, kinh doanh, qu?n tr?, k? toán, tài chính, ngân hàng; ki?n th?c pháp lu?t trong ho?t d?ng tài chính-ngân hàng.
+     CÐR3: Ki?n th?c co b?n và chuyên sâu v? áp d?ng công ngh? trong linh v?c tài chính ngân hàng, kinh doanh s?, giúp dào t?o ngu?i h?c có kh? nang n?m b?t ti?n b? khoa h?c và công ngh? tuong x?ng v?i trình d? dào t?o.
+     CÐR4: T?ng h?p du?c các ki?n th?c v? l?p k? ho?ch, t? ch?c và giám sát các quá trình trong m?t linh v?c ho?t d?ng c? th?, giúp dào t?o ngu?i h?c kh? nang t? h?c, sáng t?o, thích nghi v?i môi tru?ng làm vi?c.
+     CÐR5: V?n d?ng thành th?o và t?ng h?p du?c các ki?n th?c co b?n v?  thi?t k?, mô hình hoá, qu?n lí, di?u hành ho?t d?ng chuyên môn.
+      b) V? ki nang
+     CÐR6: Các ki nang c?n thi?t d? có th? gi?i quy?t các v?n d? ph?c t?p trong linh v?c công ngh? tài chính và kinh doanh s? nhu: k? nang tin h?c, k? nang l?p trình, k? nang ?ng d?ng trí tu? nhân t?o, ki nang ngh? nghi?p; k? nang nang tu duy ph?n bi?n và phê phán; k? nang kh?i nghi?p; k? nang chuyên môn liên quan d?n các ho?t dô?ng giao d?ch kinh t? - tài chính; kh? nang l?p lu?n tu duy và gi?i quy?t v?n d?; kh? nang nghiên c?u và khám phá ki?n th?c; kh? nang tu duy theo h? th?ng.
+     CÐR7: Ki nang ngo?i ng?: trình d? ti?ng Anh tuong duong B?c 4 trong khung 6 b?c c?a Vi?t Nam. Giúp dào t?o ngu?i h?c có kh? nang h?i nh?p qu?c t?.
+     c) V? m?c t? ch? và trách nhi?m
+     CÐR8: Làm vi?c d?c l?p ho?c làm vi?c theo nhóm trong di?u ki?n làm vi?c thay d?i, ch?u trách nhi?m cá nhân và trách nhi?m d?i v?i nhóm. Có ph?m ch?t d?o d?c, ý th?c ngh? nghi?p, trách nhi?m công dân. 
+     CÐR9: Có nang l?c d?n d?t v? chuyên môn nghi?p v?; có ý th?c và nang l?c h?p tác trong công vi?c; có ki?n th?c v? pháp lu?t trong kinh doanh; có sáng ki?n trong quá tri`nh th?c hi?n nhi?m v? du?c giao; có kh? nang dua ra du?c k?t lu?n v? các v?n d? nghi?p v? và k? thu?t ph?c t?p v? công ngh? tài chính và kinh doanh s?.
+     Ghi chú: Không k? kh?i ki?n th?c chung thì các h?c ph?n th?c hành, th?c t?p c?a sinh viên b?c d?i h?c chi?m g?n 18% t?ng s? tín ch? (Ð? co s?, Ð? án chuyên ngành; Th?c t?p doanh nghi?p (2 h?c ph?n), Khóa lu?n t?t nghi?p). Nhu v?y sinh viên r?t du?c chú tr?ng d?n vi?c th?c hành, th?c t?p doanh nghi?p d? có th? làm vi?c du?c ngay sau khi t?t nghi?p. 
+     Sau khi t?t nghi?p, sinh viên/h?c viên có d? trình d? chuyên môn và nang l?c d? d?m nh?n các v? trí công tác sau:
+     Ð?i v?i sinh viên /h?c viên d?nh hu?ng Công ngh? tài chính:
+     Nhóm 1: Chuyên viên/ nhà qu?n lí ho?ch d?nh chi?n lu?c, qu?n lí, ki?m soát h? th?ng tài chính t?i các co quan qu?n lí tài chính nhà nu?c t?i Vi?t Nam; các t? ch?c tài chính qu?c t? và khu v?c; các co quan/t? ch?c nghiên c?u phát tri?n công ngh?, các phòng thí nghi?m sáng t?o,...
+      Nhóm 2: Chuyên viên/ nhà qu?n lí công ngh? tài chính, phát tri?n công ngh? tài chính, phát tri?n s?n ph?m d?ch v? tài chính m?i t?i các ngân hàng thuong m?i, công ty tài chính, công ty ch?ng khoán.
+      Nhóm 3: Chuyên viên/ nhà qu?n lí làm vi?c t?i các công ty phát tri?n công ngh?, các công ty công ngh? tài chính, các công ty phát tri?n ph?n m?m, các công ty cung ?ng d?ch v? cho th? tru?ng tài chính. 
+     ? C? th?: Blockchain developer; App developers; Cybersecurity analyst; Data scientist. 
+      Nhóm 4: Làm ch? các d? án kh?i nghi?p trong linh v?c công ngh? tài chính.  
+     Nhóm 5: Gi?ng viên t?p s? và nghiên c?u viên t?i các tru?ng d?i h?c, vi?n nghiên c?u.
+     Ð?i v?i sinh viên / h?c viên d?nh hu?ng Kinh doanh s?
+     Nhóm 1: Chuyên viên/ nhà qu?n lí phân tích Kinh doanh s?
+     Các nhà phân tích Kinh doanh s? dánh giá luu lu?ng truy c?p web mà công ty c?a h? nh?n du?c. H? nghiên c?u thông tin liên quan d?n ngành c?a h? d? hi?u rõ hon nh?ng gì dang x?y ra trên th? tru?ng. Các nhà phân tích Kinh doanh s? khuy?n ngh? cách các công ty có th? tang cu?ng kinh doanh b?ng cách cung c?p thông tin và d?ch v? áp d?ng cho khách hàng tr?c tuy?n. Trong m?t s? tru?ng h?p, các nhà phân tích Kinh doanh s? có th? tham gia vào vi?c phát tri?n s?n ph?m.
+     Nhóm 2: Chuyên viên / nhà qu?n lí bán hàng ki thu?t s?
+     Ngu?i qu?n lí bán hàng ki thu?t s? ch?u trách nhi?m phát tri?n, th?c hi?n và qu?n lí các m?c tiêu bán hàng h? tr? công ty và các s?n ph?m và / ho?c d?ch v? c?a công ty. Cá nhân này dóng m?t vai trò quan tr?ng trong vi?c tang nh?n th?c v? thuong hi?u trong linh v?c ki thu?t s? bên c?nh vi?c thúc d?y luu lu?ng truy c?p trang web và thu hút khách hàng ti?m nang.
+     Nhóm 3: Chuyên viên /Giám d?c truy?n thông ki thu?t s?
+     M?t s? ngu?i có th? g?i v? trí này là ngu?i qu?n lí c?ng d?ng truy?n thông xã h?i vì lí do chính dáng, ngu?i qu?n lí truy?n thông ki thu?t s? giám sát các n? l?c truy?n thông ki thu?t s? c?a công ty, bao g?m các trang web và n?n t?ng xã h?i nhu Facebook, Instagram, Twitter và Pinterest. Giám d?c truy?n thông ki thu?t s? ch?u trách nhi?m v? vi?c t?o và ch?nh s?a n?i dung có th? chia s?; xác d?nh n?n t?ng nào phù h?p nh?t cho t?ng ph?n n?i dung; xây d?ng và qu?n lí h? so và s? hi?n di?n trên m?ng xã h?i; d?n d?u các chi?n d?ch xã h?i và tìm ki?m có tr? ti?n và phân tích hi?u su?t c?a các chi?n d?ch dó; duy trì tính d?ng nh?t c?a thuong hi?u trên t?t c? các n?n t?ng; do lu?ng c?u hình SEO; giám sát phân tích; x? lí ngân sách ki thu?t s?; và nuôi du?ng các m?i quan h? v?i nhà cung c?p.
+      Nhóm 4: Chuyên viên /Giám d?c chi?n lu?c s? và thuong m?i di?n t?
+     Giám d?c chi?n lu?c ki thu?t s? và thuong m?i di?n t? ch?u trách nhi?m c?ng tác v?i các c?ng s? da ch?c nang trong toàn công ty, qu?n lí t?t c? các khía c?nh c?a ho?t d?ng kinh doanh thuong m?i di?n t?, bao g?m chi?n lu?c và phát tri?n n?i dung, thi?t k? trang web, l?p k? ho?ch kinh doanh, phân tích trang web và công ngh?.
+     Nhóm 5: Chuyên viên /Giám d?c thuong hi?u ki thu?t s?
+     Ngu?i qu?n lí thuong hi?u ki thu?t s? ch?u trách nhi?m v? tr?i nghi?m ?o c?a ngu?i tiêu dùng trên toàn b? công ty và ho?t d?ng c?a công ty. Cá nhân này giúp doanh nghi?p thúc d?y s? phát tri?n v? thuong hi?u và dòng s?n ph?m c?a mình b?ng cách di?u ch?nh các qui trình qu?n lí thuong hi?u v?t lí truy?n th?ng v?i các qui trình truy?n thông xã h?i và xem xét các phân khúc ki thu?t s? dang thay d?i nhanh chóng nhu ?ng d?ng di d?ng, m?ng xã h?i và ti?p th? d?a trên Internet.
+     Nhóm 6: Chuyên viên v? truy?n thông s?
+     Các chuyên viên truy?n thông ki thu?t s? dóng vai trò nhu m?t chi nhánh m? r?ng c?a m?t t? ch?c, giám sát các b? ph?n qu?ng cáo, khuy?n m?i, ti?p th?, quan h? công chúng và công ngh? thông tin. Các cá nhân làm vi?c v?i tu cách là chuyên gia truy?n thông ki thu?t s? có các ki nang chuyên môn cao, t?p trung vào phuong ti?n và công ngh? m?i. M?t chuyên gia truy?n thông ki thu?t s? s? d?ng ki nang thi?t k? và công ngh? d? t?o n?i dung du?c s? d?ng trong s?n xu?t video và trên các trang web, cung nhu n?i dung âm thanh, hi?u ?ng d?c bi?t và ho?t ?nh.
+     3. Kh? nang h?c t?p, nâng cao trình d? sau khi t?t nghi?p
+     C? nhân ngành Công ngh? tài chính và Kinh doanh s? có kh? nang thích ?ng và làm vi?c hi?u qu? trong môi tru?ng da van hóa; Có th? ti?p t?c h?c lên trình d? th?c si/ti?n si ? chuyên ngành phù h?p, c? th?:
+     - Có kh? nang t? c?p nh?t các ki?n th?c m?i liên quan d?n công ngh? tài chính và kinh doanh s?;
+     - Có kh? nang nghiên c?u, h?c t?p d?c l?p trong các môi tru?ng nghiên c?u t?i các trung tâm nghiên c?u, h?c vi?n, d?i h?c hàng d?u trong và ngoài nu?c v?i d?y d? các ki nang v? ngo?i ng? và nghiên c?u chuyên sâu.
+      
+
+     B. Ma tr?n chu?n d?u ra
+
+Mã h?c ph?nTên h?c ph?nS? tín ch?Chu?n d?u ra (CÐR)Chu?n d?u ra v? ki?n th?cChu?n d?u ra v? k? nangCÐR v? m?c t? ch? và trách nhi?mPLO1PLO2PLO3PLO4PLO5PLO6PLO7PLO8PLO9Kh?i ki?n th?c chung (Chua tính Giáo d?c th? ch?t, Giáo d?c qu?c phòng-an ninh)PHI1006Tri?t h?c Mác - Lênin33    2   Marxist-Leninist PhylosophyPEC1008Kinh t? chính tr? Mác - Lênin23    2   Marxist-Leninist Political EconomyPHI1002Ch? nghia xã h?i khoa h?c23    2   Scientific SocialismHIS1001L?ch s? Ð?ng c?ng s?n Vi?t Nam23    2   Revolutionary Guidelines of  Vietnam Communist PartyPOL1001Tu tu?ng H? Chí Minh23    2   Ho Chi Minh's Ideology ISV1019Nh?p môn công ngh? s? và ?ng d?ng trí tu? nhân t?o3 33  3 33Introduction to Digital Technology and Artificial Intelligence ApplicationsTHL1057Nhà nu?c và pháp lu?t d?i cuong (d?y ti?ng vi?t)22    2   State and General LawISV1020K? nang b? tr? 1*1   3 3 34Soft skills 1ISV1023K? nang b? tr? 2*1   3 3 34Soft skills 2ISV1024K? nang b? tr? 3*1   3 3 34Soft skills 3FLF1108Ti?ng Anh B2 (**)5      4  English B2PES1001Giáo d?c th? ch?t *43        Physical EducationCME1001Giáo d?c qu?c phòng - an ninh *83        National Defence Education Kh?i ki?n th?c theo linh v?cISV1015Nh?p môn ngành Công ngh? tài chính và Kinh doanh s?2 33333 33Introduction to FinTech and Digital BusinessISV2008K? thu?t l?p trình 33 3  3 3 Programming Techniques?Toán cao c?p 4 3   3 3 Advanced mathematics?Lí thuy?t xác su?t và th?ng kê toán (cho ki thu?t)3 3   3 3 Theory of Probability and Mathematical Statistics (for engineering)ISV2011Phát tri?n b?n thân và tính chuyên nghi?p333 3 3 33Personal Development and Career ManagementISV1014Nh?p môn kinh t?3 3  33 33Introduction to EconomicsKh?i ki?n th?c theo kh?i ngànhCác h?c ph?n b?t bu?cISV2012T? ch?c và qu?n tr? kinh doanh3 33333 33Business Organization and ManagementISV2013Kinh t? lu?ng3 33 33 33EconometricsISV2014Tài chính can b?n3 33 33 33Fundamentals of FinanceISV2015Nguyên lí K? toán3 33 33 33Principles of AccountingISV2016Co s? d? li?u3 33  3 33Databases ISV3010Ð? án Co s?3 33333 33Project Basics ISV3016Ti?p c?n Doanh nghi?p2 33333 33Enterprise approachH?c ph?n t? ch?n  (ch?n 1 h?c ph?n 3 tín ch?)ISV2017Thi?t k? và phát tri?n ?ng d?ng web3 33  3 3 Web Design and DevelopmentISV2010Lãnh d?o và xây d?ng d?i ngu3 2 3 3 33Leadership and Team BuildingISV3009Kh?i nghi?p3 2 3 3 33EntrepreneurshipISV2044 Công ngh? và Xã h?i323   3 33Technology and SocietyKh?i ki?n th?c theo nhóm ngànhCác h?c ph?n b?t bu?cINS3274Ngôn ng? l?p trình cho Khoa h?c d? li?u3 33 33 33Programming Language for Data ScienceINS3080Trí tu? nhân t?o3 33 34 33Artificial IntelligenceINS3050Nh?p môn Khoa h?c d? li?u3 33  3 33Introduction to Data ScienceINS3056Mô hình hóa và thi?t k? các h? th?ng thông tin3 33333333Information Systems Modeling and DesignINS3028Qu?n tr? r?i ro và b?o hi?m3 333 3 33Risk Management and Insurance INE3060Thuong m?i di?n t?3 333 3 33E-CommerceCác h?c ph?n t? ch?n (ch?n 1 h?c ph?n 3 tín ch? và 1 h?c ph?n 2 tín ch?)INS2060Ð?i m?i công ngh? thông tin và kinh doanh3 33 33 33IT and Business InnovationINS2023Qu?n tr? ho?t d?ng3 33333 33Operations ManagementINS3061Các h? th?ng thông tin doanh nghi?p 3 33333 33Enterprise Information SystemsINS3050C?u trúc d? li?u và gi?i thu?t3 33  3 33Data Structures and AlgorithmsINS3021Qu?n tr? chu?i cung ?ng toàn c?u3 33333 33Global Supply Chain ManagementINS2057Quy?n s? h?u trí tu?2 33  3 33Intellectual Property RightsINS2060Qu?n tr? quan h? khách hàng2 33333 33Customer Relationship ManagementINS3173Marketing và truy?n thông 2 33333 33Marketing and MediaINS3209Ki nang s? và d?i m?i sáng t?o 2 33333 33Digital Skills and InnovationKh?i ki?n th?c ngành  (ch?n m?t trong hai hu?ng)Các h?c ph?n b?t bu?cINS3273     Tài chính doanh nghi?p3 333 3 33Corporate FinanceINS3068Các quy trình và công ngh? thanh toán di?n t?3 333 3 3 E-Payment Processes & TechnologyFIB3005Ð?u tu và qu?n lí danh m?c d?u tu3 333 3 33Investment and Portfolio ManagementINS1076Phuong pháp nghiên c?u cho Khoa h?c t? nhiên và Công ngh?2 33    33Methodology of Natural Science and TechnologyINS3062Các nguyên lí an toàn thông tin3 33  3 33Principles of Information SecurityINS3212Blockchain và ti?n ki thu?t s?3 33333 33Blockchain and CryptocurrencyCác h?c ph?n t? ch?n (ch?n m?t trong hai hu?ng)Công ngh? tài chínhINS3032Tài chính qu?c t?3 333 3 33International FinanceINS3085Tính toán tài chính trong qu?n tr? b?o hi?m và r?i ro tài chính3 333 3 33Financial Computing for ActuariesINS3046H?c máy3 333 3 33Machine learningINS3259Phân tích d? li?u tài chính3 333 3 33Financial data AnalysisINS3233H? th?ng thông tin cho ngân hàng3 333 3 33Information Systems for Banks INS3234Ð? án trong Công ngh? tài chính3 44444444Projects in FinTechKinh doanh s?INS2003Nguyên lí marketing3 33333 33Principles of MarketingINS3283Maketing s?3 33333 33Digital MarketingINS3263Phân tích quy?t d?nh        Marketing3 3333 33Marketing decision analysis3INS3067Các quy trình và công ngh? ngân hàng bán l?3 33333 33Retailing Banking Processes & TechnologyINS2037H? th?ng thông tin và các quy trình kinh doanh3 33333 33Business Information Systems and ProcessesINS3236Ð? án trong Kinh doanh s?3 44444 44Projects in Digital BusinessTh?c t?p và khóa lu?n t?t nghi?p/ các h?c ph?n thay th? khóa lu?n t?t nghi?pTh?c t?pINS4001Th?c t?p th?c t?55 5555555InternshipKhóa lu?n t?t nghi?p ho?c các h?c ph?n thay th?INS4011Khóa lu?n t?t nghi?p56 6666666Graduation Thesis 
+PH?N III: N?I DUNG CHUONG TRÌNH ÐÀO T?O
+
+1. Tóm t?t yêu c?u chuong trình dào t?o
+T?ng s? tín ch? c?a chuong trình dào t?o d?i h?c: 130 tín ch?
+(chua tính các h?c ph?n GDTC, GDQP-AN)
+C? th?:- Kh?i ki?n th?c chung:
+(chua tính các h?c ph?n GDTC, GDQP-AN) 21 tín ch?
+- Kh?i ki?n th?c theo linh v?c:  18 tín ch?- Kh?i ki?n th?c theo kh?i ngành:23 tín ch?- Kh?i ki?n th?c theo nhóm ngành:23 tín ch?+ Các h?c ph?n b?t bu?c: 18 tín ch?+ Các h?c ph?n t? ch?n:  5/23 tín ch?- Kh?i ki?n th?c ngành 
+(ch?n m?t trong hai hu?ng)45 tín ch?+ Các h?c ph?n b?t bu?c:  17 tín ch?+ Các h?c ph?n l?a ch?n
+(ch?n m?t trong hai hu?ng):
+Công ngh? tài chính:   
+Kinh doanh s?:   18/36 tín ch? 
+18 tín ch?18 tín ch?- Th?c t?p và khóa lu?n t?t nghi?p10 tín ch?T?ng s? tín ch? (c?p b?ng c? nhân):130 tín ch?
+o 
+2. Khung chuong trình dào t?o
+STTMãH?c ph?nS? tín ch?S? gi? tín ch? H?c ph?n tiên quy?tGhi chúh?c ph?n(ghi b?ng ti?ng Vi?t và ti?ng Anh)Lí thuy?t1Th?c hành2T? h?c3T?ng s? gi?IKh?i ki?n th?c chung21      (chua tính Giáo d?c th? ch?t, Giáo d?c qu?c phòng - an ninh và k? nang b? tr?, Ti?ng Anh B2)1PHI1006Tri?t h?c Mác - Lênin3303090150  Marxist-Leninist Philosophy2PEC1008Kinh t? chính tr? Mác - Lênin2202060100PHI1006 Marx-Lenin Political Economy3PHI1002Ch? nghia xã h?i khoa h?c230070100PHI1006 Scientific Socialism4HIS1001L?ch s? Ð?ng C?ng s?n Vi?t Nam2202060100  Revolutionary Guidelines of Vietnam Communist Party5POL1001Tu tu?ng H? Chí Minh2202060100  Ho Chi Minh's Ideology 6ISV1019Nh?p môn công ngh? s? và ?ng d?ng trí tu? nhân t?o3273687150  Introduction to Digital Technology and Artificial Intelligence Applications7THL1057Nhà nu?c và pháp lu?t d?i cuong 2241264100  State and General Law8ISV1020K? nang b? tr? 1 (*)1      Soft skills 1ISV1023K? nang b? tr? 2 (*)1      Soft skills 2ISV1024K? nang b? tr? 3 (*)1      Soft skills 39FLF1108Ti?ng Anh B2 (**)5      English B210PES1001Giáo d?c th? ch?t (*)4      Physical Education11CME1001Giáo d?c qu?c phòng - an ninh (*)8      National Defence EducationIIKh?i ki?n th?c theo linh v?c18      12ISV1015Nh?p môn ngành Công ngh? tài chính và Kinh doanh s?2202060100  Introduction to FinTech and Digital Business13ISV2008Ki thu?t l?p trình 3156075150  Programming Techniques14?Toán cao c?p 43060110200  Advanced mathematics15?Lí thuy?t xác su?t và th?ng kê toán (cho ki thu?t)3273687150  Theory of Probability and Mathematical Statistics (for engineering)16ISV2011Phát tri?n b?n thân và tính chuyên nghi?p3273687150  Personal Development and Career Management17ISV1014Nh?p môn kinh t?3361896150  Introduction to EconomicsIIIKh?i ki?n th?c theo kh?i ngành23      III.1H?c ph?n b?t bu?c20      18ISV2012T? ch?c và qu?n tr? kinh doanh3361896 ISV1014 Business Organization and Management19ISV2013Kinh t? lu?ng3      Econometrics20ISV2014Tài chính can b?n3361896 ISV1014 Fundamentals of Finance21ISV2015Nguyên lí K? toán34530125   Principles of Accounting22ISV2016Co s? d? li?u3273687150ISV1019 Databases 23ISV3010Ð? án Co s?3156075150  Project Basics 24ISV3017Ti?p c?n Doanh nghi?p206040100  Enterprise approachIII.2H?c ph?n t? ch?n  (ch?n 1 h?c ph?n 3 tín ch?)3      25ISV2017Thi?t k? và phát tri?n ?ng d?ng web3303090150ISV1019 Web Design and Development26ISV2010 3153055100  Leadership and Team Building27ISV3009Kh?i nghi?p3303090150  Entrepreneurship28ISV2044 Công ngh? và Xã h?i3303090150  Technology and SocietyIVKh?i ki?n th?c theo nhóm ngành23      IV. 1H?c ph?n b?t bu?c18      29INS3274Ngôn ng? l?p trình cho Khoa h?c d? li?u3273687 ISV1019 Programming Language for Data Science30INS3080Trí tu? nhân t?o3303090150ISV1019 Artificial Intelligence31INS3254Nh?p môn Khoa h?c d? li?u3303090150ISV1019 Introduction to Data Science32INS3056Mô hình hóa và thi?t k? các h? th?ng thông tin3273687 ISV2016 Information system modeling and design33INS3028Qu?n tr? r?i ro và b?o hi?m3303090150ISV2014 Risk Management and Insurance 34INE3060Thuong m?i di?n t?3303090 ISV2012 E-CommerceIV.2H?c ph?n t? ch?n  (ch?n 1 h?c ph?n 3 tín ch? và 1 h?c ph?n 2 tín ch?)5      35INS2060Ð?i m?i công ngh? thông tin và kinh doanh3273687150ISV2012 IT and Business Innovation36INS2023Qu?n tr? ho?t d?ng3303090150ISV2012 Operations Management37INS3061Các h? th?ng thông tin doanh nghi?p 3273687150  Enterprise Information Systems38INS3050C?u trúc d? li?u và gi?i thu?t3273687 ISV2008 Data Structures and Algorithms39INS3021Qu?n tr? chu?i cung ?ng toàn c?u3303090150ISV2012 Global Supply Chain Management40INS2057Quy?n s? h?u trí tu?2241264100THL1056 Intellectual Property Rights41INS2060Qu?n tr? quan h? khách hàng2241264100  Customer Relationship Management42INS3173Marketing và truy?n thông 2303090150  Marketing and Media43INS3209Ki nang s? và d?i m?i sáng t?o 2241264100  Digital Skills and InnovationVKh?i ki?n th?c ngành 45      V.1Các h?c ph?n b?t bu?c17      44INS3273     Tài chính doanh nghi?p3303090150ISV2014 Corporate Finance45INS3068Các quy trình và công ngh? thanh toán di?n t?3273687150INE3060 E-Payment Processes & Technology46FIB3005Ð?u tu và qu?n lí danh m?c d?u tu3303090150ISV2014 Investment and Portfolio Management47INS1076Phuong pháp nghiên c?u cho Khoa h?c t? nhiên và Công ngh?2211861100  Methodology of Natural Science and Technology48INS3062Các nguyên lí an toàn thông tin3361896   Principles of Information Security49INS3212Blockchain và ti?n ki thu?t s?3273687150  Blockchain and CryptocurrencyV.2Các h?c ph?n l?a ch?n chuyên sâu (theo m?t trong hai chuyên ngành): 1818      V.2.1Công ngh? tài chính: 1818      50INS3032Tài chính qu?c t?3303090150ISV2014 International Finance51INS3085Tính toán tài chính trong qu?n tr? b?o hi?m và r?i ro tài chính3303090150  Financial Computing for Actuaries52INS3046H?c máy3273687150  Machine learning53INS3259Phân tích d? li?u tài chính3224682150ISV2014 Financial data Analysis54INS3233H? th?ng thông tin cho ngân hàng3273687150ISV2012 Information Systems for Banks 55INS3234Ð? án trong Công ngh? tài chính309060150  Projects in FinTechV.2.2Kinh doanh s?: 1818      56INS2003Nguyên lí marketing3234483150  Principles of Marketing57INS3283Maketing s?3      Digital Marketing58INS3263Phân tích quy?t d?nh        Marketing3361896150  Marketing decision analysis59INS3067Các quy trình và công ngh? ngân hàng bán l?3273687150  Retailing Banking Processes & Technology60INS2037H? th?ng thông tin và các quy trình kinh doanh3273687   Business Information Systems and Processes61INS3236Ð? án trong Kinh doanh s?309060   Projects in Digital BusinessV.3Khóa lu?n t?t nghi?p/các h?c ph?n thay th? khóa lu?n t?t nghi?p10      62INS4036Th?c t?p th?c t?50150100250  Internship63INS4011Khóa lu?n t?t nghi?p50150100250  Graduation Thesis  T?ng c?ng130Ðu?c c?p b?ng c? nhân 
+      (*): H?c ph?n không tích luy tín ch? 
+      (**): H?c ph?n Ti?ng Anh B2 ? b?c d?i h?c do sinh viên t? tích luy, có tính vào t?ng tín ch? nhung không tính di?m trung bình chung tích luy
+      Ð?n h?t nam th? 2, sinh viên ph?i d?t trình d? ti?ng Anh B2 theo khung tham chi?u trình d? ngôn ng? chung c?a Châu Âu (tuong duong b?c trình d? b?c 4 theo Khung nang l?c ngo?i ng? 6 b?c dùng cho Vi?t Nam) ho?c hoàn thành chuong trình ti?ng Anh d? b? t?i Tru?ng Qu?c t?. 
+      Các h?c ph?n thu?c kh?i ki?n th?c nhóm ngành và ngành du?c gi?ng d?y b?ng ti?ng Anh.
+      Ngoài các h?c ph?n trong khung chuong trình du?c tính tích lu? tín ch?, sinh viên có th? dang kí h?c thêm các h?c ph?n c?a các chuong trình khác t?i Tru?ng Qu?c t? và du?c ghi vào b?ng di?m ph? nhung không tính vào trung bình chung h?c t?p.
+      S? tín ch? h?c ph?n Ti?ng Anh B2 (SÐH) là 5 tín ch?, du?c tính vào s? tín ch? tích luy trong CTÐT nhung không dùng d? tính di?m trung bình chung tích luy. H?c viên cao h?c du?c mi?n h?c ph?n Ti?ng Anh B2 (SÐH) n?u có ch?ng ch? ti?ng Anh tuong duong b?c 4 theo khung trình d? ngo?i ng? 6 b?c c?a Vi?t Nam.
+      - Ngoài các h?c ph?n trong khung chuong trình du?c tính tích lu? tín ch?, sinh viên có th? dang kí h?c thêm các h?c ph?n c?a các chuong trình khác t?i Tru?ng Qu?c t? và du?c ghi vào b?ng di?m ph? nhung không tính vào trung bình chung h?c t?p.
+      - Luu ý: M?t tín ch? du?c tính tuong duong 50 gi? h?c t?p d?nh m?c c?a ngu?i h?c, bao g?m c? th?i gian d? gi? gi?ng, gi? h?c có hu?ng d?n, t? h?c, nghiên c?u, tr?i nghi?m và d? ki?m tra, dánh giá; d?i v?i ho?t d?ng d?y trên l?p, m?t tín ch? yêu c?u th?c hi?n t?i thi?u 15 gi? gi?ng ho?c 30 gi? th?c hành, thí nghi?m, th?o lu?n trong dó m?t gi? trên l?p du?c tính b?ng 50 phút.
+      (1): Lý thuy?t
+      (2): Th?c hành, Thí nghi?m, Th?o lu?n
+      (3): Th?c t?p, Nghiên c?u, T? h?c có ki?m tra dánh giá
+      
+      
+
+     3. Danh m?c tài li?u tham kh?o
+STTMã
+h?c ph?nH?c ph?n
+(ghi b?ng ti?ng Vi?t và
+ti?ng Anh)S? tín ch?Danh m?c tài li?u tham kh?o
+(1. Tài li?u b?t bu?c, 2. Tài li?u tham kh?o thêm)IKh?i ki?n th?c chung261PHI1006Tri?t h?c Mác - Lênin
+Marxist-Leninist Philosophy 3Theo quy d?nh c?a ÐHQGHN2PEC1008Kinh t? chính tr? Mác-Lênin
+Marxist-Leninist Political Economy2Theo quy d?nh c?a ÐHQGHN3PHI1002Ch? nghia xã h?i khoa h?c
+Scientific Socialism2Theo quy d?nh c?a ÐHQGHN4HIS1001L?ch s? Ð?ng c?ng s?n Vi?t Nam
+Revolutionary Guidelines of Vietnam Communist Party2Theo quy d?nh c?a ÐHQGHN5POL1001Tu tu?ng H? Chí Minh
+Ho Chi Minh's Ideology 2Theo quy d?nh c?a ÐHQGHNFLF1107Ti?ng Anh B1
+English B15Theo quy d?nh c?a ÐHQGHN6ISV1019Nh?p môn công ngh? s? và ?ng d?ng trí tu? nhân t?o
+Introduction to Digital Technology and Artificial Intelligence Applications31.Tài li?u b?t bu?c
+Peter Weverka and Timothy L. Warner, Office 365 All-in-One For Dummies (For Dummies (Computer/Tech)), For Dummies; 1st edition, (2019), ISBN-13: ? 978-1119576242
+2. Tài li?u tham kh?o
+Shelley Gaskin, Alicia Vargas , & 2 more, Computer Concepts and Applications, 3rd Edition7THL1057Nhà nu?c và pháp lu?t d?i cuong 
+State and General Law21.Tài li?u b?t bu?c: 
+[1] Lê Minh Toàn, 2022, Pháp lu?t d?i cuong, Chính tr? qu?c gia Publishing.
+2. Tài li?u tham kh?o thêm: 
+[2] Mai Hong Quy, 2015, Introduction to Vietnamese Law, H?ng Ð?c Publishing
+ [3]  Ðào Trí Úc & Hoàng Th? Kim Qu? (2017) Giáo trình d?i cuong v? Nhà nu?c và Pháp lu?t, NXB Ð?i h?c Qu?c gia Hà N?i
+[4] Hames J.B., Eken Y, (2019) Introduction to Law, Pearson Education8ISV1020K? nang b? tr? 1*
+Soft skills 11Trung tâm Tu v?n, Ðào t?o và Chuy?n giao tri th?c, Tru?ng Qu?c t?, ÐHQGHNISV1023K? nang b? tr? 2*
+Soft skills 21Trung tâm Tu v?n, Ðào t?o và Chuy?n giao tri th?c, Tru?ng Qu?c t?, ÐHQGHNISV1024K? nang b? tr? 3*
+Soft skills 31Trung tâm Tu v?n, Ðào t?o và Chuy?n giao tri th?c, Tru?ng Qu?c t?, ÐHQGHN9FLF1108Ti?ng Anh B2**
+English B25Theo quy d?nh c?a ÐHQGHN10PES1001Giáo d?c th? ch?t *
+Physical Education4Theo quy d?nh c?a ÐHQGHN11CME1001Giáo d?c qu?c phòng - an ninh *
+National Defence Education 8Theo quy d?nh c?a ÐHQGHNIIKh?i ki?n th?c theo linh v?c2012ISV1015Nh?p môn ngành Công ngh? tài chính và Kinh doanh s?
+Introduction to FinTech and Digital Business
+21. FinTech for Dummies, 1st Edition, S. O'Hanlon et all, J.Wiley & Sons, Inc, 2020. ISBN-13: 978-1119427261
+2. Digital Business Transformation: How Established Companies Sustain Competitive Advantage From Now to Next, 1st edition, J.Wiley & Sons, Inc, 2021. ISBN-13: 978-111975867913ISV2008K? thu?t l?p trình 
+Programming Techniques31.Stroustrup, Bjarne - Programming_ Principles and Practice Using C++ 2n ed- Pearson Education_Addison-Wesley (2015)
+2. McConnell, Steve - Code Complete-Publisher; Microsoft Press (2016)14ISV1012Toán cao c?p 
+Advanced Mathematics41. Ian Jacques (2018), Mathematics for Economics and Business, 9th Edition, Prentice Hall.
+2. S. T. Tan (2006), Finite Mathematics for Managerial, Life and Social Sciences, 8th Edition, Thompson Brooks/Cole.15ISV1018Lí thuy?t xác su?t và th?ng kê toán
+Theory of Probability and Mathematical Statistics31. E. A. Selvanathan, S. Selvanathan, G. Keller (2017), Australian Business Statistics, 7th Edition, Cengage Learning Australia.
+2. E. A. Selvanathan (2008), Learning Statistics & Excel in Tandem, 2nd Edition, Cengage Learning Australia16ISV2011Phát tri?n b?n thân và tính chuyên nghi?p
+Personal Development and Career Management31. H?c li?u b?t bu?c
+Psychology of Success: Maximizing Fulfillment in Your Career and  Life, seventh edition, by Denis Waitley, McGraw-Hill 2020;
+2. H?c li?u tham kh?o
+The Study Skills Handbook, 5th Edition, by Stella Cottrell, Macmillan 201917ISV1014Nh?p môn kinh t?
+Introduction to Economics31. H?c li?u b?t bu?c
+N. Gregory Mankiw. (2018). Principles of Economics, 8th Edition, Cengage Learning
+2. H?c li?u tham kh?o
+Field, B. C., & Field, M. K. (2016). Environmental economics: an introduction, 7th. McGraw-Hill Education.IIIKh?i ki?n th?c theo kh?i ngành2918ISV2012T? ch?c và qu?n tr? kinh doanh
+Business Organization and Management31. DAFT, R. L. (2012) New era of Management, Australia; Mason, OH, South-Western
+2. GHUMAN, K. & ASWATHAPPA, K. (2010) Management concept, practice and cases, New Delhi, McGraw Hill
+3. GS.TS Nguy?n Thành Ð? (2012), Giáo trình qu?n tr? kinh doanh, NXB ÐH Kinh t? qu?c dân19
+ISV2013Kinh t? lu?ng
+Econometrics41. Jeffrey M. Wooldridge, Introductory Econometrics: A Modern Approach, 5th  edition, Cengage Learning, 2016
+  2. Damodar N. Gujarati, Dawn C. Porter, Basic Econometrics, 5th edition, Mc Graw Hill, 2009
+3. Lê H?ng Nh?t và c?ng s? (2019) Giáo trình kinh t? lu?ng, NXB ÐH Qu?c Gia H? Chí Minh
+20ISV2014Tài chính can b?n
+Fundamentals of Finance31. Ross, Westerfield and Jordan. (2015) 11th edn; Fundamentals of Corporate Finance. McGraw Hill.
+2. Arnold, G. (2013) Corporate Financial Management, 5th edn, Prentice Hall
+3. Bùi Van V?n và c?ng s? (2013), Giáo trình tài chính doanh nghi?p, NXB H?c vi?n Tài chính21ISV2015
+Nguyên lí K? toán
+Principles of Accounting4
+1. Needles B.E., Powers M., Crosson S.V. (2014) Principles of Accounting (chapters 1-16), 12th edition, South-Western Cengage Learning
+2. Horngren CT, Harrison WT and Oliver MJ (2012) Financial & Managerial Accounting (chapters 1 - 15), 3rd edition, Pearson International
+3. Nguy?n H?u Ánh và c?ng s? (2020), Giáo trình Nguyên lí k? toán, NXB ÐH Kinh t? qu?c dân22ISV2016
+Co s? d? li?u
+Databases 31. H?c li?u b?t bu?c
+CORONEL, C., and MORIS, S. 2016, Database Systems: Design, Implementation, and  Management.12th  Ed., Thomson Course Technology
+2. H?c li?u tham kh?o
+Raghu Ramakrishnan and Johannes Gehrke, Database Management Systems 3rd edition, 2009, McGraw Hill, ISBN 0-07-246563-8
+3. Phan T?n Qu?c và c?ng s? (2019), Giáo trình Co s? d? li?u, NXB ÐH Qu?c gia TP H? Chí Minh23ISV3010Ð? án co s?
+Project Basics3Ðu?c cung c?p b?i ngu?i hu?ng d?n khi sinh viên th?c hi?n d? án.24ISV3015Ti?p c?n Doanh nghi?p
+Enterprise approach3IVKh?i ki?n th?c theo nhóm ngành26IV.1Các h?c ph?n b?t bu?c2125ISV2017Thi?t k? và phát tri?n ?ng d?ng web
+Web Design and Development31. H?c li?u b?t bu?c
+Introducing Web Development by Jörg Krause Released December 2016 Publisher(s): Apress
+ISBN: 9781484224991
+2. H?c li?u tham kh?o
+Author: David Flanagan; Title: JavaScript - The Definitive Guide, 7e: The Definitive Guide: Master the World's Most-used Programming Language Paperback - 29 May 2020; Publisher: O'Reilly26ISV2010Lãnh d?o và xây d?ng d?i ngu
+Leadership and Team Building21. Richard L. Daft (2015), The Leadership Experience, 6th Edition, Cengage Learning.
+2. Pendleton, D. & Furnham (2016), A. Leadership: All you need to know, 2nd Edition, Palgrave Macmillan, London.
+27ISV3009Kh?i nghi?p
+Entrepreneurship31. Steve Mariotti and Caroline Glackin (2016). Entrepreneurship: Starting & Operating a small business, 4th edition, Pearson Publishing
+2. Norman M. Scarborough and Jeffrey R. Cornwall (2016). Essentials of Entrepreneurship and Small Business Management, 8th (global) edition, Pearson Publishing28ISV2044Công ngh? và Xã h?i
+Technology and Society329INS3274Ngôn ng? l?p trình cho Khoa h?c d? li?u
+Programming Language for Data Science31. H?c li?u b?t bu?c
+[WM] Wes McKinney, "Python for Data Analysis. Agile Tools for Real World Data", 2nd edition, O'Reilly Media (2017).
+
+2. H?c li?u tham kh?o
+[JVG] John V. Guttag, "Introduction to Computation and Programming Using Python: With Application to Understanding Data", The MIT Press; second edition edition (August 12, 2016)30INS3080Trí tu? nhân t?o
+Artificial Intelligence3Stuart J. Russell, Peter Norvig (2021), Artificial Intelligence: A Modern Approach, Global Edition, Pearson. ISBN: 978-1292401133. 
+ Joshua Eckroth (2018), Python artificial intelligence project for beginners, Packt Publishing.31INS3254Nh?p môn Khoa h?c d? li?u
+Introduction to Data Science31. H?c li?u b?t bu?c
+Nathan George, "Practical Data Science with Python: Learn tools and techniques from hands-on examples to extract insights from data," Packt Publishing, ISBN: 1801071977,9781801071970, 2021
+Galit Shmueli, Peter C. Bruce, Amit V. Deokar, Nitin R. Patel - Machine Learning for Business Analytics_ Concepts, Techniques and Applications in RapidMiner-Wiley, 2023
+2. H?c li?u tham kh?o
+Finlay, Steven. "Artificial intelligence and machine learning for business: A no-nonsense guide to data driven technologies." No. 4th ed. Relativistic, 2021.
+Provost, Foster, and Tom Fawcett. "Data Science for Business: What you need to know about data mining and data-analytic thinking. " O'Reilly Media, Inc., 2013.32INS3056Mô hình hóa và thi?t k? các h? th?ng thông tin31. Tài li?u b?t bu?c
+-	Alan Dennis, Barbara Haley Wixom, David Paul Tegarden (2020), Systems Analysis & Design, an Object-oriented Approach with UML, 6th Edition, Wiley, ISBN: 1119561213, 9781119561217.
+-	MACIASZEK, L. A., 2005, Requirements Analysis and System Design. 2nd Ed., Addison Wesley, ISBN: 0321204646.
+2. Tài li?u tham kh?o
+-	BENNETT, S., MCROBB, S. and FARMER, R., 2010, Object -Oriented Systems Analysis and Design Using UML, 4th Ed., McGraw Hill, ISBN:9780077125363.33INS3028Qu?n tr? r?i ro và b?o hi?m
+Risk Management and Insurance31. Needles B.E., Powers M., Crosson S.V. (2014) Principles of Accounting (chapters 1-16), 12th edition, South-Western Cengage Learning
+2. Horngren CT, Harrison WT and Oliver MJ (2012) Financial & Managerial Accounting (chapters 1 - 15), 3rd edition, Pearson International
+Nhi?u tác gi? (2019), Bài gi?ng Qu?n tr? r?i ro, NXB ÐH Kinh t? Qu?c dân34INE3060Thuong m?i di?n t?
+E-Commerce31. Kenneth C. Laudon, Carol Guerco Traver (2015). E-commerce: Business, technology, society. Pearson,
+2. Turban, E. et al (2015), A Managerial and Social Networks Perspective, Eighth Edition Springer Texts in Business and Economics, 2015
+Nguy?n Vi?t Khôi (2020), Giáo trình Thuong m?i di?n t?, t? lí thuy?t d?n ?ng d?ng, NXB ÐH Qu?c gia Hà N?iIV.2Các h?c ph?n t? ch?n (ch?n 1 h?c ph?n 3 tín ch? và 1 h?c ph?n 2 tín ch?)5/1835INS2060Ð?i m?i công ngh? thông tin và kinh doanh
+IT and Business Innovation31. H?c li?u b?t bu?c
+ Melissa Schilling. 2016. Strategic Management of Technological Innovation (Irwin Management), 5th Edition. McGraw Hill Education, ISBN-13: 978-1259539060.
+2. H?c li?u tham kh?o
+Osama A. Hashmi. 2016. Innovation Thinking Methods for the Modern Entrepreneur: Disciplines of thought that can help you rethink industries and unlock 10x better solutions. Next Thirty Press, ISBN: 978-09973587-2-8 36INS2023Qu?n tr? ho?t d?ng 
+Operation Management31. H?c li?u b?t bu?c
+R. Dan Reid, Nada R. Sanders (2019). Operations Management - An Integrated Approach, 7th ed., John Wiley and Sons, Inc.
+2. H?c li?u tham kh?o
+David A. Collier, James R. Evans (2010). Operation Management. South-Western, 201037INS3061Các h? th?ng thông tin doanh nghi?p 
+Enterprise Information Systems3H?c li?u b?t bu?c
+Indian Institute of Banking & Finance (2017) Information System for Banks, ISBN-10 : ? 938639443X;  ISBN-13 ?: ? 978-9386394439.  
+H?c li?u tham kh?o
+Kenneth C. Laudon (2020), Management Information Systems: Managing the Digital Firm, 16th Edition, New York University, ISBN-10 ? : ? 0135191793, ISBN-13 ? : ? 978-0135191798.
+38INS3050C?u trúc d? li?u và gi?i thu?t
+Data Structures and Algorithms31. H?c li?u b?t bu?c
+Debdutta Pal, Suman Halder - Data Structure and Algorithm with C-ALPHA SCIENCE INTL (2018).
+2. H?c li?u tham kh?o
+Data structures and algorithm analysis in C++ / Mark Allen Weiss, Florida International University. - Fourth edition.  Copyright (c) 2014 Pearson Education, Inc., publishing as Addison-Wesley.
+39INS3021Qu?n lí chu?i cung ?ng toàn c?u
+Global Supply Chain Management31. H?c li?u b?t bu?c
+Nada R. Sanders (2020) Supply Chain Management: A Global Perspective, 3rd Edition, Wiley
+2. H?c li?u tham kh?o
+Coyle. Et al. (2017) Supply Chain Management: A Logistics Perspective, 10th Edition, Cengage Learning
+Ðinh Bá Hùng Anh và c?ng s? (2020), Qu?n tr? chu?i cung ?ng, NXB Kinh T? TP. H? Chí Minh40INS2058Quy?n s? h?u trí tu?
+Intellectual Property Rights31.H?c li?u b?t bu?c
+Tru?ng Ð?i h?c Lu?t Hà N?i, Giáo trình lu?t SHTT Vi?t Nam, Nxb. Công an nhân dân, Hà N?i, 2017.
+2.H?c li?u tham kh?o
+Lê Ðình Ngh? và Vu Th? H?i Y?n (ch? biên), Giáo trình lu?t SHTT, Nxb. Giáo d?c Vi?t Nam, Hà N?i, 200941INS3209Qu?n tr? quan h? khách hàng
+Customer Relationship Management2H?c li?u b?t bu?c
+Francis Buttle, Stan Maklan (2019), Customer Relationship Management, Concept and Technologies, Routledge; 4th edition
+H?c li?u tham kh?o
+Jagdish N. Sheth, Atul Parvatiyar and G. Shainesh (Eds.), Customer Relationship Management - Emerging Concepts, Tools and Applications, (21st Reprint 2017), McGraw Hill Education42INS3173Marketing và truy?n thông 
+Marketing and Media2H?c li?u b?t bu?c
+Social Media Marketing 4th Edition, Tracy L. Tuten, (2020), SAGE Publications Ltd
+H?c li?u tham kh?o
+??Social Media Marketing 4th Edition, Tracy L. Tuten, (2020), SAGE Publications Ltd43INS3139K? nang s? và d?i m?i sáng t?o
+Digital Skills and Innovation2H?c li?u b?t bu?c
+Joe Peppard & John Ward. (2016) 4th Edition. The Strategic Management of Information Systems: Building a Digital Strategy. Wiley.
+H?c li?u tham kh?o
+Robert D. Galliers, Dorothy E. Leidner. (2015) 2nd Edition. Strategic Information Management Challenges and Strategies in Managing Information Systems. RoutledgeVKh?i ki?n th?c ngành  (ch?n m?t trong hai hu?ng)39V.1Các h?c ph?n b?t bu?c1444INS3273Tài chính doanh nghi?p
+Corporate Finance31. H?c li?u b?t bu?c
+Ross, Westerfield and Jordan. (2015) 11th edn; Fundamentals of Corporate Finance. McGraw Hill.
+2. H?c li?u tham kh?o
+Ross, Westerfield and Jordan. (2013) 10th edn; Fundamentals of Corporate Finance. McGraw Hill.45INS3068Các quy trình và công ngh? thanh toán di?n t?
+E-Payment Processes & Technology31. H?c li?u b?t bu?c
+Dominique Rambure and Alec Nacamuli (2008), Payment Systems: From the Salt Mines to the Board Room, Palgrave Macmillan, ISBN-13: 978-0230202504.
+2. H?c li?u tham kh?o
+Margaret TAN (2004), E-Payment: The Digital Exchange, NUS Press, ISBN-13: 978-997169285846FIB3005Ð?u tu và qu?n lí danh m?c d?u tu
+Investment and Portfolio Management31. H?c li?u b?t bu?c
+Bodie, Z., Kane, A. and Markus, A.J. (2017) Investment, 11th edn, McGraw-Hill Education.
+2. H?c li?u tham kh?o
+Elton, Edwin J., Martin J. Gruber, Stephen J. Brown, and William N. Goetzmann, Modern Portfolio Theory and Investment Analysis, 9th edn, Wiley47INS1076Phuong pháp nghiên c?u cho Khoa h?c t? nhiên và Công ngh?
+Methodology of Natural Science and Technology2Uma Sekaran, Roger J. Bougie. Research methods for business: a skill-building approach, 7th edition, John Wiley & Sons, 2016
+Mark Saunders, Philip Lewis và Adrian Thornhill, Phuong pháp nghiên c?u trong kinh doanh, d?ch gi? Nguy?n Van Dung, Nxb. Tài chính, 2010.
+Larry B. Christensen, R. Burke Johnson, Lisa A. Turner, Research Methods, Design, and Analysis, 2011, Pearson.48INS3062Các nguyên lí an toàn thông tin
+Principles of Information Security31. H?c li?u b?t bu?c
+Michael E. Whitman and Herbert J. Mattord. Principles of Information Security, Sixth Edition. ISBN-10 1337102067, ISBN-13 978-1337102063. Cengage, 2017.
+2. H?c li?u tham kh?o
+Michael E. Whitman, Herbert J. Mattord, and Andrew Green. Hands-On Information Security Lab Manual, Fourth Edition. ISBN-10 1285167570, ISBN-13 978-1285167572. Cengage, 2014.49INS3212Blockchain và Ti?n ki thu?t s?
+Blockchain and Cryptocurrency 31. H?c li?u b?t bu?c
+Elad Elrom, The Blockchain Developer: A Practical Guide for Designing, Implementing, Publishing, Testing, and Securing Distributed Blockchain-based Projects, Apress, 2019
+2. H?c li?u tham kh?o
+Andreas M. Antonopoulos, Mastering Bitcoin: Programming the Open Blockchain, 2nd edition, O'Reilly Media, 2017V.2Các h?c ph?n t? ch?n (ch?n m?t trong hai hu?ng)25/50V.2.1Công ngh? tài chính2550INS3032Tài chính qu?c t?
+International Finance3International Financial Management, 14th edition, Jeff Daruma, 2023
+      International Financial Management, 13th edition, Jeff Daruma, 2019
+Additional Reading Materials provided by the lecturer51INS3085Tính toán tài chính trong qu?n tr? b?o hi?m và r?i ro tài chính
+Financial Computing for Actuaries31. Wai-Sum Chan, Yiu-KuenTse, Financial Mathematics for Actuaries, Updated Edition, McGraw Hill. ISBN: 978-125-901148-1, 2013
+2. Marek Capinski, Tomasz Zastawniak, Mathematics for Finance: An Introduction to Financial Engineering, 2nd Edition, Springer. ISBN: 978-0857290816, 201152INS3046H?c máy
+Machine learning31. H?c li?u b?t bu?c
+John D. Kelleher, Brian Mac Namee, Aoife D`arcy. Fundamentals of Machine Learning for Predictive Data Analytics: Algorithms, Worked Examples, and Case Studies (The MIT Press), 624 pages, 2015.
+2. H?c li?u tham kh?o
+Ian Goodfellow, Yoshua Bengio, Aaron Courville, Francis Bach. Deep Learning. The MIT Press (November 18, 2016)53INS3259Phân tích d? li?u tài chính
+Financial data analysis3Ruey S. Tsay, Analysis of Financial Time Series, 3rd edition, John Wiley, 2010.
+Ruey S. Tsay, An Introduction to Analysis of Financial Data with R, John Wiley, 2013.54INS3233H? th?ng thông tin cho ngân hàng
+Information Systems for Banks 31.Indian Institute of Banking & Finance (2017) Information System for Banks, ISBN-10 ? : ? 938639443X
+2. Kenneth C. Laudon (2020), Management Information Systems: Managing the Digital Firm, 16th Edition, New York University, ISBN-10 ? : ? 0135191793, ISBN-13 ? : ? 978-013519179855INS3234Ð? án trong Công ngh? tài chính
+Projects in FinTech3Ðu?c cung c?p b?i ngu?i hu?ng d?n khi sinh viên th?c hi?n d? án.V.1.2Kinh doanh s?2556INS2003Nguyên lí marketing
+Principles of Marketing31. H?c li?u b?t bu?c
+Kotler, P. and Armstrong, G. (2017) Principles of Marketing, 17th Edition, Global Edition, Pearson Prentice Hall. 
+2. H?c li?u tham kh?o
+G. Armstrong & P. Kotler, Marketing an introduction, Pearson Education Limited, 201157INS3235Maketing s?
+Digital Marketing41. H?c li?u b?t bu?c
+Digital Marketing 7th Dave Chaffey, Fiona Ellis-Chadwick, Pearson (2019)
+2. H?c li?u tham kh?o
+58INS3283Phân tích quy?t d?nh        Marketing
+Marketing decision analysis359INS3067Các quy trình và công ngh? ngân hàng bán l?
+Retailing Banking Processes & Technology3H?c li?u b?t bu?c
+Duran, R. E. (2012), Financial Services Technology: Processes, Architecture, and Solutions, Cengage Learning Asia, ISBN-13: 978-9814416122.
+Pond, R (2017), Retail Banking, Gosbrook, ISBN: 1912184001,9781912184002
+H?c li?u tham kh?o
+ L. Wewege, M. C. Thomsett (2019), The Digital Banking Revolution: How Fintech Companies Are Transforming the Retail Banking Industry Through Disruptive Financial Innovation, De Gruyter, ISBN: 1547418338,978-1547418336.
+60INS2037H? th?ng thông tin và các quy trình kinh doanh
+Business Information Systems and Processes31. H?c li?u b?t bu?c
+Laudon K.C., Laudon J.P. Management Information Systems: Managing the Digital Firm, 5th Edition 2018. Pearson Publisher. ISBN-13: 978-0134639710
+2. H?c li?u tham kh?o
+O'BRIEN, J. and MARAKAS, G., 2013. Introduction to Information Systems, 16th Ed, McGraw-Hill61INS3236Ð? án trong Kinh doanh s?
+Projects in Digital Business3Ðu?c cung c?p b?i ngu?i hu?ng d?n khi sinh viên th?c hi?n d? án.V.4Th?c t?p và khóa lu?n t?t nghi?p/ các h?c ph?n thay th? khóa lu?n t?t nghi?p10V.4.1Th?c t?p562INS4036Th?c t?p th?c t?
+Internship5V.4.2Khóa lu?n t?t nghi?p ho?c các h?c ph?n thay th?563INS4011Khóa lu?n t?t nghi?p
+Graduation Thesis 5Ðu?c cung c?p b?i ngu?i hu?ng d?n khi sinh viên th?c hi?n khóa lu?n t?t nghi?pT?ng s?130Ðu?c c?p b?ng c? nhân
+
+
+     4. Ð?i ngu cán b? gi?ng d?y
+TTMã h?c ph?nTên h?c ph?nS? tín ch?Cán b? gi?ng d?yH? và tênCh?c danh khoa h?c, h?c v?Chuyên ngành dào t?oÐon v? công tácIKh?i ki?n th?c chung261. PHI1006Tri?t h?c Mác - Lênin
+Marxist-Leninist Philosophy3Ð?i h?c Khoa h?c Xã h?i và Nhân van - ÐHQGHN2. PEC1008Kinh t? chính tr? Mác - Lênin
+Marxist-Leninist Political Economy23. PHI1002Ch? nghia xã h?i khoa h?c
+Scientific Socialism24. HIS1001L?ch s? Ð?ng c?ng s?n Vi?t Nam
+Revolutionary Guidelines of Vietnam Communist Party25. POL1001Tu tu?ng H? Chí Minh
+Ho Chi Minh's Ideology 26. FLF1107Ti?ng Anh B1
+English B157. ISV1019Nh?p môn công ngh? s? và ?ng d?ng trí tu? nhân t?o
+Introduction to Digital Technology and Artificial Intelligence Applications3Nguy?n Thanh TùngPGS.TSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN1. Vu Vi?t VuTi?n siCông ngh? thông tinTi?n si8. THL1057Nhà nu?c và pháp lu?t d?i cuong 
+State and General Law2Nguy?n Vu HoàngPGS.TSLu?t h?cH?c vi?n chính tr? khu v?c 11. Nguy?n Th? Anh ThoTh?c si Kinh t? d?i ngo?iÐ?i h?c Lu?t Hà N?i9. ISV1020K? nang b? tr? 
+Soft SkillsTrung tâm Tu v?n, Ðào t?o và Chuy?n giao tri th?c, Tru?ng Qu?c t?, ÐHQGHN10. ISV1023K? nang b? tr? 2
+Soft SkillsTrung tâm Tu v?n, Ðào t?o và Chuy?n giao tri th?c, Tru?ng Qu?c t?, ÐHQGHN11. ISV1024K? nang b? tr? 3
+Soft SkillsTrung tâm Tu v?n, Ðào t?o và Chuy?n giao tri th?c, Tru?ng Qu?c t?, ÐHQGHN12. FLF1108Ti?ng Anh B2 (*)
+English B2513. PES1001Giáo d?c th? ch?t 
+Physical Education4Trung tâm Giáo d?c th? ch?t và th? thao - ÐHQGHN14. CME1001Giáo d?c qu?c phòng - an ninh 
+National Defence Education 8Trung tâm Giáo d?c th? ch?t và th? thao - ÐHQGHNIIKh?i ki?n th?c theo linh v?c2015. ISV1015Nh?p môn ngành Công ngh? tài chính và Kinh doanh s?
+Introduction to FinTech and Digital Business2Tr?n Ð?c Qu?nhTi?n siCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHNTr?n Th? OanhTi?n siCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN16. ISV2008K? thu?t l?p trình 
+Programming Techniques3Truong Công ÐoànTi?n siCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHNNguy?n Ðình Tr?n LongTh?c SiThi?t k? h? th?ng thông tinÐ?i H?c Hà N?i17. ISV1012Toán cao c?p 
+Advanced Mathematics4Nguy?n H?i ThanhPGS.TSToán Tin ?ng d?ngTru?ng Qu?c t? - ÐHQGHNLê Ð?c Th?nhTi?n siToánTru?ng Qu?c t? - ÐHQGHN18. ISV1018Lí thuy?t xác su?t và th?ng kê toán
+Theory of Probability and Mathematical Statistics3Nguy?n H?i ThanhPGS.TSToán Tin ?ng d?ngTru?ng Qu?c t? - ÐHQGHNLê Ð?c Th?nhTi?n siToánTru?ng Qu?c t? - ÐHQGHN19. ISV2010Lãnh d?o và xây d?ng d?i ngu
+Leadership and Team Building2Nghiêm Xuân HoàTi?n siKinh t?Tru?ng Qu?c t? - ÐHQGHNMai AnhTi?n siKhoa h?c qu?n LíTru?ng Qu?c t? - ÐHQGHN20. ISV2011Phát tri?n b?n thân và tính chuyên nghi?p
+Personal Development and Career Management3Nguy?n Th? Kim OanhTi?n siK? toánTru?ng Qu?c t? - ÐHQGHNNgô Trí TrungTi?n siQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHN21. ISV1014Nh?p môn kinh t?
+Introduction to Economics3Lê Huong LinhTi?n siKinh t?Tru?ng Qu?c t? - ÐHQGHNPh?m Th? M? H?nhTi?n siKinh t?ÐH Ngo?i ThuongIIIKh?i ki?n th?c theo kh?i ngành2922. ISV2012T? ch?c và qu?n tr? kinh doanh
+Business Organization and Management3Ph?m Huong TrangTh?c SiQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHNTr?n Công ThànhTi?n siQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHN23. 
+ISV2013Kinh t? lu?ng
+Econometrics4Nguy?n Quang Thu?nTi?n siCông ngh? thông tin
+Tru?ng Qu?c 
+t? - ÐHQGHNNguy?n Van H?nhTi?n siToán tin ?ng d?ngHV Nông nghi?p VN24. ISV2014Tài chính can b?n
+Fundamentals of Finance3Chu Van HùngTh?c SiNgân hàngTru?ng Qu?c t? - ÐHQGHNLê Th? Thu Hu?ngTi?n siTài chínhTru?ng Qu?c t? - ÐHQGHN25. ISV2015Nguyên lí K? toán
+Principles of Accounting
+
+4Nguy?n Th? Kim OanhTi?n siK? toánTru?ng Qu?c t? - ÐHQGHNChu Huy AnhTh?c SiTài chínhTru?ng Qu?c t? - ÐHQGHN26. ISV2016
+Co s? d? li?u
+Databases 3Tr?n Th? OanhTSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHNRachel ChungPGS.TSH? th?ng thông tinChatham University27. ISV2017Thi?t k? và phát tri?n ?ng d?ng web
+Web Design and Development3Nguy?n Thanh TùngPGS.TSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHNNguy?n Doãn ÐôngTSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN28. ISV3009Kh?i nghi?p
+Entrepreneurship3Ðoàn Thu TrangTi?n siQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHNBùi M? TrinhTi?n siQu?n LíTru?ng Qu?c t? - ÐHQGHN29. ISV3010Ð? án co s?
+Project Basics330. ISV3015Th?c t?p Doanh nghi?p
+Internship3IVKh?i ki?n th?c theo nhóm ngành26IV.1Các h?c ph?n b?t bu?c2131. INS3274Ngôn ng? l?p trình cho Khoa h?c d? li?u
+Programming Language for Data Science
+3Truong Công ÐoànTSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHNNguy?n Ðình VanTSCông ngh? thông tinMICA-HUST32.INS3080Trí tu? nhân t?o
+Artificial Intelligence3Hà M?nh HùngTSK? thu?t Ði?nTru?ng Qu?c t? - ÐHQGHNKim Ðình TháiTSK? thu?t Ði?nTru?ng Qu?c t? - ÐHQGHN33.INS3254Nh?p môn Khoa h?c d? li?u
+Introduction to Data Science3Hà M?nh HùngTSK? thu?t Ði?nTru?ng Qu?c t? - ÐHQGHNTruong Công ÐoànTSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN34INS3056Mô hình hóa và thi?t k? các h? th?ng thông tin
+Information system modeling and design
+3
+Vu Vi?t VuTSCông ngh? thông tinVi?n Công Ngh? Thông tin, Ð?i h?c Qu?c gia Hà N?iMichael OmarThSCông ngh? thông tinTru?ng Ð?i h?c FPT
+35INS3028Qu?n tr? r?i ro và b?o hi?m
+Risk Management and Insurance
+3Nguy?n Phú HungTi?n siQu?n Lí kinh t? và tài chínhTru?ng Qu?c t? - ÐHQGHNChu Van HùngTh?c SiNgân hàngTru?ng Qu?c t? - ÐHQGHN36INE3060Thuong m?i di?n t?
+E-Commerce 3Ðoàn Thu TrangTi?n siQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHNLê Huong LinhTi?n siKinh t?Tru?ng Qu?c t? - ÐHQGHNIV.2Các h?c ph?n t? ch?n (ch?n 1 h?c ph?n 3 tín ch? và 1 h?c ph?n 2 tín ch?)5/1838INS2058Quy?n s? h?u trí tu?
+Intellectual Property Rights3Hà Tú C?uTi?n siTu phápVi?n Khoa h?c Pháp Lí36. Phan Qu?c NguyênTSLu?t kinh t?Ð?i h?c Qu?c gia Hà N?i39INS3050C?u trúc d? li?u và gi?i thu?t
+Data Structures and Algorithms3Hà M?nh HùngTi?n siCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN36. Tr?n Th? NgânPGS. TSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN40INS2060Ð?i m?i công ngh? thông tin và kinh doanh
+IT and Business Innovation3Nguy?n Th? Th?yPGS.TSKhoa h?c máy tínhÐ?i h?c Nông nghi?p Vi?t NamLê Duy Ti?nThSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN41INS2023Qu?n tr? ho?t d?ng 
+Operation Management 3Nguy?n Phú HungTi?n siQu?n Lí kinh t? và tài chínhTru?ng Qu?c t? - ÐHQGHN39. Ph?m Huong TrangTh?c SiQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHN42INS3173Marketing và truy?n thông 
+Marketing and Media2Ph?m Th? LiênPGS.TSQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHN39. H? Nguyên Nhu ÝTi?n siQu?n Lí công nghi?pTru?ng Qu?c t? - ÐHQGHN43INS3139K? nang s? và d?i m?i sáng t?o
+Digital Skills and Innovation2Nguy?n Phú HungTSQu?n Lí kinh t? và tài chínhTru?ng Qu?c t? - ÐHQGHN39. Lê Trung ThànhTSÐi?n t? vi?n thôngTru?ng Qu?c t? - ÐHQGHNINS3209Qu?n tr? quan h? khách hàng
+Customer Relationship Management2Lê Th? MaiTi?n siK? toánTru?ng Qu?c t? - ÐHQGHNNguy?n Th? H?ng HanhTi?n siKinh doanh di?n t? và d?ch v?Tru?ng Qu?c t? - ÐHQGHNKh?i ki?n th?c ngành  (ch?n m?t trong hai hu?ng)49Các h?c ph?n b?t bu?c1439. INS3273Tài chính doanh nghi?p
+Corporate Finance3Ð? Phuong Huy?nTi?n siTài chínhTru?ng Qu?c t? - ÐHQGHN39. Lê Th? Thu Hu?ngTi?n siTài chínhTru?ng Qu?c t? - ÐHQGHN40. INS3046H?c máy
+Machine learning3H? Tú B?oGSKhoa h?c máy tínhTru?ng Qu?c t? - ÐHQGHN39. Tr?n Ð?c Qu?nhTSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN41. INS1076Phuong pháp nghiên c?u cho Khoa h?c t? nhiên và Công ngh?
+Methodology of Natural Science and Technology2Michael OmarThSCông ngh? thông tinTru?ng Ð?i H?c FPT39. Ph?m Th? Vi?t HuongTSÐi?n t? Vi?n ThôngTru?ng Qu?c t? - ÐHQGHN42. INS3062Các nguyên lí an toàn thông tin
+Principles of Information Security3Lê Anh Ng?cTSK? thu?t thông tin và truy?n thôngÐ?i h?c Swinburne, FPT, Vi?t Nam39. Nguy?n Ð?i Th?TSCông ngh? thông tinÐ?i h?c công ngh?, Ð?i h?c Qu?c gia Hà N?i.INS3212      Blockchain và ti?n ki thu?t s?
+Blockchain and Cryptocurrency 3Hà M?nh HùngTSK? thu?t Ði?nTru?ng Qu?c t? - ÐHQGHNTruong Công ÐoànTSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHNCác h?c ph?n t? ch?n (ch?n m?t trong hai hu?ng)25/50Công ngh? tài chính2543. INS3032Tài chính qu?c t?
+International Finance3Ð? Phuong Huy?nTSTài chínhTru?ng Qu?c t? - ÐHQGHN39. Chu Van HùngTh?c SiNgân hàngTru?ng Qu?c t? - ÐHQGHN44. INS3085Tính toán tài chính trong qu?n tr? b?o hi?m và r?i ro tài chính
+Financial Computing for Actuaries339. 45. FIB3005
+Ð?u tu và qu?n lí danh m?c d?u tu
+Investment and Portfolio Phân 
+
+3Nguy?n Anh Tu?nPGS.TSTài chínhBan Ðào t?o- ÐHQGHN39. Nguy?n Phuong MaiTi?n siQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHN46. INS3259Phân tích d? li?u tài chính
+Financial data analysis3Nguy?n Phuong MaiTi?n siQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHN39. Hà M?nh HùngÐi?n-Ði?n T?Tru?ng Qu?c t? - ÐHQGHN47. INS3170Công ngh? chu?i kh?i cho các d? án tài chính
+Blockchain for Financial Projects4Truong Công ÐoànTSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN39. Nguy?n Ðình VanTSCông ngh? thông tinVi?n MICA- Ð?i H?c Bách Khoa Hà N?i48. INS3068Các quy trình và công ngh? thanh toán di?n t?
+E-Payment Processes & Technology3Nguy?n Thanh TùngPGS.TSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHN39. Nguy?n Van ThoanTSKinh t?Ð?i h?c Ngo?i Thuong49. INS3233H? th?ng thông tin cho ngân hàng
+Information Systems for Banks 3
+Vu Vi?t VuTSCông ngh? thông tinVi?n Công Ngh? Thông tin, Ð?i h?c Qu?c gia Hà N?i39. Nguy?n Th? Thu Th?yPGS.TSKhoa h?c máy tínhÐ?i h?c thuong m?i50. INS3234Ð? án trong Công ngh? tài chính
+Projects in FinTech3V.1.2Kinh doanh s?2556. INS2003Nguyên lí marketing
+Principles of Marketing3Ph?m Th? LiênPGS.TSQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHNH? Nguyên Nhu ÝTi?n siQu?n Lí công nghi?pTru?ng Qu?c t? - ÐHQGHN57. INS3021Qu?n tr? chu?i cung ?ng toàn c?u
+Global Supply Chain Management3Nguy?n Th? H?ng HanhTi?n siKinh doanh di?n t? và d?ch v?Tru?ng Qu?c t? - ÐHQGHNTr?n Công ThànhTi?n siQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHN58. INS3235Ti?p th? s?
+Digital Marketing4Ph?m Th? LiênPGS.TSQu?n tr? kinh doanhTru?ng Qu?c t? - ÐHQGHNH? Nguyên Nhu ÝTi?n siQu?n Lí công nghi?pTru?ng Qu?c t? - ÐHQGHN59. INS3061Các h? th?ng thông tin doanh nghi?p 
+Enterprise Information Systems3H? Tú B?oGSKhoa h?c máy tínhTru?ng Qu?c t? - ÐHQGHNNgô Xuân BáchTSCông ngh? thông tinPTIT60. INS3067Các quy trình và công ngh? ngân hàng bán l?
+Retailing Banking Processes & Technology3Hà M?nh HùngTSKi thu?t di?nTru?ng Qu?c t? - ÐHQGHNKim Ðình TháiTSKi thu?t di?nTru?ng Qu?c t? - ÐHQGHN61. INS3088Th? nghi?m ra quy?t d?nh kinh doanh
+Experiments for Business Decision Making3Lê Th? MaiTi?n siK? toánTru?ng Qu?c t? - ÐHQGHNChu Huy AnhTh?c SiTài chínhTru?ng Qu?c t? - ÐHQGHN62. INS2037H? th?ng thông tin và các quy trình kinh doanh
+Business Information Systems and Processes3Lê Duy Ti?nThSCông ngh? thông tinTru?ng Qu?c t? - ÐHQGHNCù Nguyên GiápThSKhoa h?c máy tínhÐ?i H?c Thuong M?i63. INS3236Ð? án trong Kinh doanh s?
+Projects in Digital Business3V.4Th?c t?p và khóa lu?n t?t nghi?p/ các h?c ph?n thay th? khóa lu?n t?t nghi?p10V.4.1Th?c t?p564. INS4036Th?c t?p th?c t?
+Internship5V.4.2Khóa lu?n t?t nghi?p ho?c các h?c ph?n thay th?565. INS4011Khóa lu?n t?t nghi?p
+Graduation Thesis 5T?ng s?130Ðu?c c?p b?ng c? nhân
+
+
+     5. Hu?ng d?n th?c hi?n chuong trình dào t?o 
+Chuong trình c? nhân Công ngh? tài chính và Kinh doanh s? du?c thi?t k? theo mô hình 4 (nam) du?c thi?t k? v?i t?ng kh?i lu?ng ki?n th?c ph?i tích luy là 130 tín ch? (chua k? Giáo d?c th? ch?t và Giáo d?c an ninh qu?c phòng). N?u sinh viên h?c ti?p th?c si, c?n tích luy là 60 tín ch? thì du?c nh?n b?ng Th?c si Công ngh? tài chính và Kinh doanh s?:
+
+T?ng s? tín ch? c?a chuong trình dào t?o d?i h?c: 130 tín ch? (chua tính các h?c ph?n GDTC, GDQP-AN)- Kh?i ki?n th?c chung:
+(chua tính các h?c ph?n GDTC, GDQP-AN) 21 tín ch?
+- Kh?i ki?n th?c theo linh v?c:  18 tín ch?- Kh?i ki?n th?c theo kh?i ngành:23 tín ch?- Kh?i ki?n th?c theo nhóm ngành:23 tín ch?+ Các h?c ph?n b?t bu?c: 18 tín ch?+ Các h?c ph?n t? ch?n:  5/23 tín ch?- Kh?i ki?n th?c ngành 
+(ch?n m?t trong hai hu?ng)45 tín ch?+ Các h?c ph?n b?t bu?c:  17 tín ch?+ Các h?c ph?n l?a ch?n
+(ch?n m?t trong hai hu?ng):
+Công ngh? tài chính:   
+Kinh doanh s?:   18/36 tín ch? 
+18 tín ch?18 tín ch?- Th?c t?p và khóa lu?n t?t nghi?p10 tín ch?T?ng s? tín ch? (c?p b?ng c? nhân):130 tín ch?      
+      Sinh viên khi h?c b?t d?u t? kh?i ki?n th?c theo nhóm ngành và ngành thì các h?c ph?n du?c th?c hi?n h?c t?p và gi?ng d?y b?ng ti?ng Anh. Ð? án t?t nghi?p và các báo cáo th?c t?p t?t nghi?p du?c th?c hi?n b?ng ti?ng Anh.
+      Chuong trình du?c t? ch?c dào t?o trong th?i gian 4 nam. Trong nam h?c th? 1 và h?c kì d?u c?a nam h?c th? 2, sinh viên du?c trang b? nh?ng ki?n th?c d?i cuong theo quy d?nh c?a B? Giáo d?c và Ðào t?o, du?c h?c tang cu?ng ti?ng Anh và các ki?n th?c khoa h?c co b?n nhu gi?i tích, d?i s?, th?ng kê, tài chính, kinh t?, tin h?c..., nh?ng ki?n th?c co b?n thi?t y?u liên quan d?n ngành dào t?o liên ngành thu?c các m?ng công ngh? thông tin, tài chính, kinh doanh, cung nhu các ki?n th?c b? tr? du?c h?c vào nam h?c th? 2, 3. K?t thúc nam th? 3 sinh viên có d?y d? ki?n th?c n?n t?ng co b?n v? kh?i ngành, nhóm ngành và s? chuy?n sang giai do?n h?c các h?c ph?n trong kh?i ki?n th?c ngành. Trong kh?i ki?n th?c ngành sinh viên du?c dang kí di theo m?t trong hai hu?ng là công ngh? tài chính ho?c là kinh doanh s?. V?i d?nh hu?ng công ngh? tài chính, sinh viên s? du?c trang b? tang cu?ng các ki?n th?c liên quan d?n tính toán tài chính trong qu?n tr? b?o hi?m và r?i ro tài chính, tài chính qu?c t?, d?u tu và qu?n lí danh m?c d?u tu, trí tu? nhân t?o, Blockchain và ti?n k? thu?t s?, Các quy trình và công ngh? thanh toán di?n t?, h? th?ng thông tin cho ngân hàng và k?t thúc v?i d? án trong công ngh? tài chính. V?i d?nh hu?ng kinh doanh s?, sinh viên s? du?c h?c các h?c ph?n chuyên sâu cho kinh doanh s? nhu là phân tích kinh doanh h? tr? ra quy?t d?nh, nguyên lí marketing, qu?n lí chu?i cung ?ng toàn c?u, ti?p th? s?, d? li?u và phân tích d? li?u cho ra quy?t d?nh, th? nghi?m ra quy?t d?nh kinh doanh, h? th?ng thông tin và các quy trình kinh doanh và k?t thúc chuyên ngành Kinh doanh s? v?i d? án v? linh v?c kinh doanh. Các h?c ph?n trong kh?i ngành s? du?c d?y trong nam th? 4. Trong kì h?c cu?i cùng, sinh viên t?p trung vào di th?c t?p th?c t? t?i doanh nghi?p và th?c hi?n d? án t?t nghi?p. Ð? án t?t nghi?p c?a sinh viên, báo cáo th?c t?p th?c t? và các h?c ph?n trong kh?i ki?n th?c ngành d?u ph?i th?c hi?n b?ng ti?ng Anh. K?t thúc dào t?o trong 4 nam v?i s? tín ch? tích luy sinh viên du?c nh?n b?ng c? nhân Công ngh? tài chính và Kinh doanh s?.
+      Chuong trình h?c du?c thi?t k? nh?m trang b? cho ngu?i h?c d?y d? ki?n th?c và ki nang chuyên sâu và nâng cao d? ho?t d?ng v? công ngh? trong môi tru?ng qu?c t?. N?i dung c?a các h?c ph?n xoay quanh vi?c k?t h?p công ngh? v?i các khía c?nh tài chính và kinh doanh s? d? t?o ra giá tr? và c?i thi?n hi?u su?t. Chuong trình dào t?o t?p trung vào s? ?ng d?ng c?a công ngh? trong linh v?c tài chính. Sinh viên s? h?c v? các công ngh? tiên ti?n nhu blockchain, trí tu? nhân t?o, big data, cloud computing và internet of things (IoT) và làm th? nào d? áp d?ng chúng vào các ho?t d?ng tài chính nhu qu?n lý tài s?n, thanh toán, giao d?ch và phân tích tài chính. Tuong t? nhu v?y chuong trình dào t?o cung chú tr?ng vào kinh doanh s?, nghia là s? d?ng công ngh? và d? li?u s? d? t?o ra co h?i kinh doanh m?i và nâng cao hi?u su?t kinh doanh. Sinh viên s? h?c cách phân tích d? li?u, ?ng d?ng trí tu? nhân t?o và xây d?ng các chi?n lu?c kinh doanh s? d? t?o ra giá tr? và tang cu?ng c?nh tranh. Chính vì v?y n?i hàm c?a ngành cung n?ng v? công ngh? (~60%), trong khi dó tài chính và kinh doanh chi?m ~ 40 %.
+      Bên c?nh các ki?n th?c lí thuy?t, các h?c ph?n trong chuong trình chú tr?ng t?i vi?c c?ng c?, nâng cao các ki nang ngh? nghi?p và ki nang m?m cho h?c viên thông qua các bài t?p th?c hành và th?o lu?n, bài t?p l?n v? các v?n d? th?c ti?n.  CTÐT g?m các h?c ph?n th?c t?p, 3 h?c ph?n d? án và các môn h?c quan tr?ng du?c thi?t k? cho h?c viên t?p trung vào ?ng d?ng th?c t? c?a ki?n th?c và k? nang dã h?c trong chuong trình. Ðây là co h?i d? sinh viên áp d?ng nh?ng gì h? dã h?c vào các d? án th?c t? và gi?i quy?t các v?n d? th?c t? trong linh v?c công ngh? tài chính và kinh doanh s?. Ð?ng th?i qua các h?c ph?n có thi?t k? Project giúp khuy?n khích sinh viên t? ch? và sáng t?o trong vi?c ch?n d? tài, phân tích và gi?i quy?t v?n d?, làm vi?c nhóm, giao ti?p hi?u qu? du?i s? giám sát và hu?ng d?n c?a các th?y cô có kinh nghi?p và các chuyên gia d?n t? doanh nghi?p. Các chuyên d? du?c ph? trách b?i các chuyên gia có kinh nghi?m th?c t?, dang d?m nhi?m ho?c dã tr?i qua các v? trí qu?n lí, chuyên gia tu v?n trong linh v?c công ngh?.
+      Cách th?c t? ch?c và qu?n lí chuong trình
+      Nguyên t?c thi?t k? và quy trình xây d?ng chuong trình: Xu?t phát t? vi?c phân tích tình hình dào t?o trong và ngoài nu?c d?i v?i ngành Công ngh? tài chính và Kinh doanh s?, can c? vào Hu?ng d?n xây d?ng các chuong trình dào t?o m?i phù h?p v?i k? ho?ch phát tri?n c?a ÐHQGHN, Tru?ng Qu?c t? dã dua ra nh?ng nguyên t?c co b?n cho vi?c thi?t k? chuong trình, bao g?m:
+      Chuong trình du?c thi?t k? trên co s? kh?o sát nhu c?u c?a th? tru?ng trong dó l?y nhu c?u th? tru?ng làm thu?c do can b?n cho nhu c?u m? chuong trình dào t?o. M?c tiêu c?a chuong trình Công ngh? tài chính và Kinh doanh s? là trang b? cho sinh viên ki?n th?c, ki nang và kinh nghi?m c?n thi?t d? ?ng d?ng thành công công ngh? vào ho?t d?ng kinh doanh, d?c bi?t là linh v?c tài chính g?n li?n v?i mô hình kinh doanh, công ngh? qu?n lí và s?n ph?m tài chính m?i, dem l?i hi?u qu? sâu, r?ng t?i các ho?t d?ng c?a t? ch?c tài chính, th? tru?ng tài chính, các co quan qu?n lí Nhà nu?c k? c? ngân hàng Trung uong. Chuong trình du?c thi?t k? trên co s? chuong trình dào t?o v? kinh doanh s? và công ngh? tài chính c?a m?t s? tru?ng d?i h?c uy tín th? gi?i nhu Hong Kong, Singapore, Australia, Áo.
+      M?c tiêu và n?i dung dào t?o du?c xây d?ng theo hu?ng chu?n hoá nh?m d?t du?c các chu?n v? ki?n th?c, ki nang, nang l?c, dáp ?ng du?c yêu c?u c?a th? tru?ng lao d?ng và doanh nghi?p s? d?ng lao d?ng v?i s?n ph?m d?u ra c?a chuong trình.
+      H? th?ng các thông tin liên quan d?n chuong trình du?c chia s? gi?a Tru?ng Qu?c t? v?i tru?ng d?i h?c d?i tác nu?c ngoài, gi?a các don v? trong Tru?ng, gi?ng viên và sinh viên d? th?c hi?n t?t t?t c? các khâu trong t? ch?c th?c hi?n và v?n hành chuong trình. 
+      Các bi?n pháp x? lí r?i ro
+      Qu?n lí chuong trình, quá trình dào t?o ch?t ch?, khoa h?c, không ng?ng nâng cao ch?t lu?ng dào t?o. Tang cu?ng công tác qu?ng bá tuy?n sinh trên các phuong ti?n thông tin d?i chúng nh?m nâng cao uy tín c?a chuong trình, tang quy mô tuy?n sinh.
+      S? d?ng ph?n kinh phí d? phòng chua s? d?ng c?a các chuong trình dã kh?ng d?nh du?c uy tín khác t?i Tru?ng, ho?c s? d?ng qu? phát tri?n ho?t d?ng s? nghi?p d? bù d?p chi phí trong tru?ng h?p s? lu?ng tuy?n sinh ít, thu không d? bù d?p chi.
+      Nhu v?y, Tru?ng Qu?c t? có d?y d? các di?u ki?n d? kh?c ph?c r?i ro v? m?t tài chính, d?m b?o ch?t lu?ng dào t?o t?t, th?c hi?n m?i cam k?t c?a mình. Sinh viên du?c hu?ng m?i quy?n l?i, k? c? trong m?t s? tru?ng h?p khi s? lu?ng sinh viên du?c tuy?n vào không d? ch? tiêu.
+     6. So sánh v?i m?t chuong trình dào t?o tiên ti?n c?a nu?c ngoài 
+     6.1 Gi?i thi?u v? chuong trình du?c s? d?ng d? xây d?ng chuong trình   
+      Trong quá trình xây d?ng chuong trình chúng tôi có tham kham kh?o chuong trình c? nhân v? Công ngh? tài chính c?a Khoa khoa h?c máy tính Tru?ng Ð?i h?c H?ng Kông (The University of Hong Kong), ngành Kinh doanh s? (Digital Business) c?a Ð?i h?c RMIT Australia, Th?c si Công ngh? tài chính c?a Ð?i h?c Duke (Duke University) c?a M?, Th?c si Kinh t? s? c?a Tru?ng King's college London, Anh. Chúng tôi ch?n chuong trình Công ngh? tài chính c?a Ð?i h?c H?ng Kông, H?ng Kông d? làm chuong trình so sánh chính v?i chuong trình c? nhân Công ngh? tài chính và Kinh doanh s? (h?c trong 4 nam). Ti?p dó chúng tôi ch?n chuong trình Th?c si Công ngh? tài chính c?a Ð?i h?c H?ng Kong, Hong Kong d? so sánh v?i chuong trình Th?c si h?c nam th? 5 c?a chuong trình Công ngh? tài chính và Kinh doanh s?. B?i vì tru?ng The University of Hong Kong là m?t trong nh?ng tru?ng n?i ti?ng và có th? h?ng cao (trong top 300 th? gi?i). Bên c?nh dó Hong Kong là m?t trong nh?ng trung tâm tài chính hàng d?u c?a th? gi?i. Vì th? ngành dào t?o Công ngh? tài chính và Kinh doanh s? r?t du?c coi tr?ng v? ch?t lu?ng dào t?o. M?t khác khi nghiên c?u chuong trình thì nh?n th?y chuong trình dào t?o c?a Ð?i h?c H?ng Kông và Th?c si có các n?i dung r?t c?n thi?t và quan tr?ng. Chuong trình này cung c?p cho sinh viên các ki?n th?c và ki nang bao g?m các kh?i ki?n th?c co b?n v? khoa h?c t? nhiên, công ngh? thông tin, công ngh? tài chính, kinh doanh s?, và m?t s? ki nang v? qu?n lí, sáng t?o, gi?i quy?t v?n d?. Các kh?i ki?n th?c này nh?m dáp ?ng nhu c?u lao d?ng ngày càng tang trong linh v?c công ngh? tài chính và Kinh doanh s? - m?t linh v?c r?t quan tr?ng trong th?i kì cách m?ng công nghi?p l?n th? tu t? giai do?n hi?n nay cho d?n 2050.
+      
+     6.2. B?ng so sánh chuong trình dào t?o 1
+6.2.1 So sánh v? m?c tiêu, tri?t lí
+
+Tiêu chí so sánhChuong trình nu?c ngoàiChuong trình công ngh? tài chính và Kinh doanh s?M?c tiêuChuong trình công ngh? Tài chính (FinTech) c?a HKU nh?m m?c dích chu?n b? cho sinh viên s? nghi?p trong th? gi?i tài chính luôn thay d?i - m?t th? gi?i du?c thúc d?y b?i nh?ng ti?n b? và d?i m?i công ngh? không ng?ng. Thông qua các khóa h?c c?a chúng tôi, sinh viên s? có du?c ki?n th?c và k? nang thi?t y?u v? tài chính, FinTech và k? thu?t s? hóa c?n thi?t d? di?u hu?ng b?i c?nh thay d?i c?a ngành tài chính. Sinh viên không ch? c?n có hi?u bi?t sâu r?ng v? tài chính và công ngh? trong th?i d?i k? thu?t s?, mà còn ph?i có nh?n th?c quan tr?ng cân b?ng v? các ràng bu?c d?o d?c và quy d?nh cung nhu ki?n th?c v? các xu hu?ng ngành nóng nh?t. Các co h?i kinh doanh du?c t?o ra b?i "d? li?u l?n" trong tài chính và b?o hi?m, cùng v?i các công ngh? k? thu?t s? m?i n?i khác bao g?m blockchain, AI và di?n toán dám mây s? du?c khám phá chi ti?t. Sinh viên t?t nghi?p du?c k? v?ng là nh?ng cá nhân thành th?o v? công ngh? và hi?u bi?t v? kinh doanh, nh?ng ngu?i có th? dua ra các gi?i pháp sáng t?o cho các ngành liên quan d?n tài chính.-Ðào t?o nhân l?c ch?t lu?ng cao, t?o ra tri th?c ph?c v? yêu c?u phát tri?n kinh t? xã h?i và h?i nh?p qu?c t?;
+-Ðào t?o nh?ng c? nhân có ph?m ch?t chính tr? d?o d?c t?t; có ki?n th?c co s? và chuyên môn v?ng vàng; có trình d? chuyên môn sâu v? linh v?c tài chính ngân hàng trong b?i c?nh k? nguyên s?, có ki?n th?c c?p nh?t và am hi?u v? công ngh? m?i ?ng d?ng trong linh v?c tài chính, dáp ?ng nhu c?u c?a các t? ch?c tài chính trong b?i c?nh phát tri?n kinh t? s? và cu?c cách m?ng công nghi?p 4.0,
+-Ða d?ng hóa mô hình dào t?o trong Ð?i h?c Qu?c gia Hà N?i;
+-Ðóng góp nâng cao ch? s? qu?c t? hóa các ho?t d?ng c?a ÐHQGHN.
+Tri?t líB?ng BASc (FinTech) du?c thi?t k? d? nuôi du?ng các nhà công ngh? tài chính và doanh nhân có ki?n th?c thi?t y?u v? c? tài chính và công ngh?, d? h? có th? d?m nh?n các vai trò hàng d?u trong d?i m?i và ?ng d?ng công ngh? tài chính.
+
+Là m?t linh v?c liên ngành m?i n?i có tác d?ng r?t l?n d?n n?n kinh t? c?a m?i xã h?i, chuong trình này k?t h?p gi?a máy tính, tài chính và các chính sách và quy d?nh d? cung c?p cho sinh viên n?n t?ng k? lu?ng v? FinTech.Ðào t?o, cung c?p và nuôi du?ng nh?ng ki?n th?c liên ngành liên quan d?n tài chính, máy tính, kinh doanh, công ngh?, và chính sách. Nh?ng sinh viên du?c dào t?o s? tr? thành nh?ng nhà công ngh? tài chính và Kinh doanh s? hàng d?u ? Vi?t Nam và trên th? gi?i, có ki?n th?c n?n t?ng co b?n t?t v? tài chính, công ngh? và Kinh doanh s?. H? có th? là nh?ng ngu?i tiên phong trong d?i m?i, sáng t?o và phát tri?n, ?ng d?ng công ngh? tài chính và Kinh doanh s? t?i các công ty tài chính toàn c?u trên th? gi?i.
+
+
+
+6.2.2 So sánh v? n?i dung dào t?o
+S? TTTên h?c ph?n c?a tru?ng nu?c ngoàiTên h?c ph?n trong chuong trình Công ngh? tài chính và Kinh doanh s?So sánh v? s? gi?ng nhau c?a các h?c ph?nIKh?i ki?n th?c chung 1.Các chuong trình d? b? d?i h?c c?a Hong Kong 
+(UG 5 Requirements)
+
+M?t s? môn n?m trong chuong trình thi này tuong t? các môn 1-9:
+
+Technical English for Computer Science
+Practical Chinese for Engineering Students
+Four University Common Core Courses
+Foundations of human knowledge
+Introduction of English linguistics
+English corpus linguistics
+Tri?t h?c Mác - Lênin
+Marxist-Leninist Philosophy2.Kinh t? chính tr? Mác - Lênin
+Marx-Lenin Political Economy3.Ch? nghia xã h?i khoa h?c
+Scientific Socialism4.L?ch s? Ð?ng C?ng s?n Vi?t Nam
+Revolutionary Guidelines of Vietnam Communist Party5.Tu tu?ng H? Chí Minh
+Ho Chi Minh's Ideology 6.Ti?ng Anh B1
+English B17.Ti?ng Anh B2
+English B28.Giáo d?c th? ch?t
+Physical Education9.Giáo d?c qu?c phòng - an ninh
+National Defence EducationIntroduction to information technology lawNhà nu?c và pháp lu?t d?i cuong 
+State and General LawGi?ng 50%
+Foundations of FinTech Programming
+(Ki?n th?c n?n t?ng v? l?p trình ?ng d?ng cho ngành Fintech)Tin h?c co s? 
+Fundamental  InformaticsGi?ng 70%IIKh?i ki?n th?c theo linh v?cNh?p môn ngành Công ngh? tài chính và Kinh doanh s?
+Introduction to FinTech and Digital Business10.
+Computer programming I
+(Các ki?n th?c v? k? thu?t l?p trìnhK? thu?t l?p trình
+Programming TechniquesGi?ng 60%Mathematical financeToán cao c?p 
+Advanced Mathematics70% Linear algebra, probability and  statisticsLí thuy?t xác su?t và th?ng kê toán
+Theory of Probability and Mathematical StatisticsGi?ng 70%`15.Sustainable leadership
+Lãnh d?o và xây d?ng d?i ngu
+Leadership and Team Building
+Gi?ng 50%
+16.Essential skills for undergraduates: foundations of data sciencePhát tri?n b?n thân và tính chuyên nghi?p
+Personal Development and Career ManagementMôn co h?c này c?a Ð?i h?c Hong Kong là nh?ng k? nang co b?n, quan tr?ng cho sinh viên v? khoa h?c d? li?u
+17.Introductory microeconomicsNh?p môn kinh t?
+Introduction to Economics
+50%IIIKh?i ki?n th?c theo kh?i ngành21.T? ch?c và qu?n tr? kinh doanh
+Business Organization and Management
+
+22.Mathematical financeKinh t? lu?ng
+EconometricsGi?ng 40%23.Corporate financeTài chính can b?n
+Fundamentals of Finance50%Regulation of financial marketsNguyên lí K? toán
+Principles of Accounting70%Introduction to database management systemsCo s? d? li?u
+Databases70%Modern technologies on World Wide WebThi?t k? và phát tri?n ?ng d?ng web
+Web Design and Development60%Law, Innovation, Technology and Entrepreneurship (LITE)Kh?i nghi?p
+Entrepreneurship60%ProjectsÐ? án co s?
+Project BasicsGi?ng nhau v? m?c dích và cách tri?n khai. Sinh viên th?c hi?n các d? án d? b?o cáo, ch? d? du?c các gi?ng viên dua raLaw, Innovation, Technology and Entrepreneurship (LITE) InternshipTh?c t?p Doanh nghi?p
+InternshipM?c dích th?c t?p doanh nghi?pIVKh?i ki?n th?c theo nhóm ngànhIV.1Các h?c ph?n b?t bu?c27.Principles of programming languagesNgôn ng? l?p trình cho Khoa h?c d? li?u
+Programming Language for Data Science
+
+
+
+Gi?ng 50%
+28.Machine learning / Artificial intelligence and deep learningTrí tu? nhân t?o
+Artificial Intelligence
+
+
+Gi?ng 80%
+29.Nh?p môn Khoa h?c d? li?u
+Introduction to Data Science30.Introduction to financial accountingMô hình hóa và thi?t k? các h? th?ng thông tin
+Information system modeling and design
+Gi?ng 70% Qu?n tr? r?i ro và b?o hi?m
+Risk Management and Insurance31.E-payment and crypto-currencyThuong m?i di?n t?
+E-CommerceGi?ng 60%IV.2Các h?c ph?n t? ch?n (ch?n 1 h?c ph?n 3 tín ch? và 1 h?c ph?n 2 tín ch?)37.Introduction to information technology lawQuy?n s? h?u trí tu?
+Intellectual Property Rights50%C?u trúc d? li?u và gi?i thu?t
+Data Structures and Algorithms38.Ð?i m?i công ngh? thông tin và kinh doanh
+IT and Business Innovation39Investments and portfolio analysisQu?n tr? ho?t d?ng
+Operations Management 50% 40.Marketing engineeringMarketing và truy?n thông 
+Marketing and Media70%41.K? nang s? và d?i m?i sáng t?o
+Digital Skills and Innovation42.Qu?n tr? quan h? khách hàng
+Customer Relationship ManagementVKh?i ki?n th?c ngànhV.1Các h?c ph?n b?t bu?c43.Regulatory and operational issues in financeTài chính doanh nghi?p
+Corporate FinanceGi?ng 50%44.Applied deep learningH?c máy
+Machine learning80%45.Data miningPhuong pháp nghiên c?u cho Khoa h?c t? nhiên và Công ngh?
+Methodology of Natural Science and Technology60%46.Cyber securityCác nguyên lí an toàn thông tin
+Principles of Information Security70%Blockchain và ti?n ki thu?t s?
+Blockchain and CryptocurrencyV.2Các h?c ph?n t? ch?n chuyên sâuV.2.1Ð?nh hu?ng Công ngh? tài chính47.Market risk analysisTính toán tài chính trong qu?n tr? b?o hi?m và r?i ro tài chính
+Financial Computing for Actuaries60%48.Tài chính qu?c t?
+International Finance
+Ð?u tu và qu?n lí danh m?c d?u tu
+Investment and Portfolio ManagementPhân tích d? li?u tài chính
+Financial data AnalysisE-payment and crypto-currencyCông ngh? chu?i kh?i cho các d? án tài chính
+Blockchain for Financial Projects
+60%51.E-payment and crypto-currencyCác quy trình và công ngh? thanh toán di?n t?
+E-Payment Processes & Technology50% 52.H? th?ng thông tin cho ngân hàng
+Information Systems for Banks53.Ð? án trong Công ngh? tài chính
+Projects in FinTech
+V.2.2Kinh doanh s?
+Không có ? bên CTÐT c?a nu?c ngoài
+57.Nguyên lí marketing
+Principles of Marketing58.Qu?n lí chu?i cung ?ng toàn c?u
+Global Supply Chain Management59.Ti?p th? s?
+Digital MarketingCác h? th?ng thông tin doanh nghi?p 
+Enterprise Information SystemsCác quy trình và công ngh? ngân hàng bán l?
+Retailing Banking Processes & TechnologyTh? nghi?m ra quy?t d?nh kinh doanh
+Experiments for Business Decision Making62.H? th?ng thông tin và các quy trình kinh doanh
+Business Information Systems and Processes
+64.Ð? án trong Kinh doanh s?
+Projects in Digital BusinessV.3Th?c t?p và Khóa lu?n t?t nghi?p65.Internship
+Th?c t?p t?i doanh nghi?pTh?c t?p th?c t?
+InternshipGi?ng nhau v? m?c dích và cách th?c tri?n khai66.Engineering Capstone Project
+Khóa lu?n t?t nghi?p
+Graduation ThesisLà h?c ph?n nam cu?i c?a Hong Kong University
+VIChuong trình Th?c si2VI.1Các h?c ph?n t? ch?nVI.1.1Công ngh? tài chínhMathematical Techniques in FinanceTính toán t?i uu trong tài chính
+Optimization in Finance70%Quantitative TradingCác mô hình th?ng kê phân tích d? li?u trong tài chính
+Stastical Model for Data Analytics in Finance50%Advanced Financial Programming and DatabasesPhân tích d? li?u l?n
+Big Data Analytics60%Text Analytics and Natural Language Processing in Finance and FintechPhân tích van b?n và x? lí ngôn ng? t? nhiên trong tài chính
+Text Analytics and NLP in Finance80%Corporate Finance and Asset ValuationÐ?nh giá tài s?n và qu?n tr? r?i ro
+Asset Pricing and Risk Management50%Current Topics in FinanceCác v?n d? duong d?i trong Công ngh? tài chính
+Contemporary Issues in Fintech70%VI.1.2Kinh doanh s?Asian Financial MarketsKinh doanh di?n t?
+E-Business50%Mô hình kinh doanh s?
+Digital Business ModelingEquity Valuation and Investment ManagementCác công ngh? qu?n lí tài s?n s? và phuong ti?n truy?n thông trong th?c t?
+Digital Asset and Media Management Technologies In Practice50%Qu?n lí cho các ngành n?i dung s?
+Management for Digital Content IndustriesBehavioral FinanceTruy?n thông xã h?i, ti?p th? và các n?n t?ng
+Social Media, Marketing and Platforms50%Current Topics in Financial TechnologyCác v?n d? duong d?i trong Kinh doanh s?
+Contemporary issues in Digital Business70%Financial Services RegulationsKinh doanh di?n t?
+E-Business50%Th?c t?p và d? án t?t nghi?pInternshipTh?c t?p th?c t? cho Th?c si
+MSc InternshipGi?ng nhau v? cách th?c tri?n khaiMSc Graduation ThesisÐ? án t?t nghi?p Th?c si
+MSc Graduation ThesisLu?n van t?t nghi?p
+7. Tóm t?t n?i dung h?c ph?n 
+
+STTMãH?c ph?nMô t? tóm t?t h?c ph?nh?c ph?n(ghi b?ng ti?ng Vi?t và ti?ng Anh)IKh?i ki?n th?c chung(chua tính Giáo d?c th? ch?t, Giáo d?c qu?c phòng - an ninh và k? nang b? tr?, Ti?ng Anh B2)1PHI1006Tri?t h?c Mác - LêninH?c ph?n cung c?p h? th?ng quan di?m lý lu?n chung nh?t v? th? gi?i và v? trí c?a con ngu?i trong th? gi?i dó, là khoa h?c v? nh?ng quy lu?t v?n d?ng, phát tri?n chung nh?t c?a t? nhiên, xã h?i và tu duy. Ngày nay, xu hu?ng toàn c?u hóa tang lên không ng?ng, Tri?t h?c Mác - Lê nin là co s? th? gi?i quan và phuong pháp lu?n khoa h?c, cách m?ng d? phân tích xu hu?ng v?n d?ng, phát tri?n c?a xã h?i hi?n d?i. S? nghi?p d?i m?i ? Vi?t Nam t?t y?u ph?i d?a trên co s? lý lu?n khoa h?c c?a Tri?t h?c Mác - Lê nin, trong dó h?t nhân là phép bi?n ch?ng duy v?t.Marxist-Leninist Philosophy2PEC1008Kinh t? chính tr? Mác - LêninH?c ph?n Kinh t? chính tr? Mác - Lênin bao g?m 6 n?i dung l?n. N?i dung d?u tiên c?a H?c ph?n là gi?i thi?u khái quát v? Kinh t? chính tr? Mác - Lênin, t? l?ch s? hình thành, phát tri?n d?n d?i tu?ng, phuong pháp nghiên c?u, ch?c nang... N?i dung th? hai bao g?m nh?ng v?n d? co b?n v? kinh t? th? tru?ng: hàng hóa, th? tru?ng, vai trò c?a các ch? th? kinh t? tham gia th? tru?ng. N?i dung th? ba trình bày nh?ng v?n d? co b?n nh?t h?c thuy?t giá tr? th?ng du - hòn dá t?ng c?a h?c thuy?t kinh t? C. Mác, bao g?m ngu?n g?c, b?n ch?t, các hình th?c bi?u hi?n... c?a giá tr? th?ng du. N?i dung th? tu trình bày v? d?c quy?n, quan h? c?nh tranh và d?c quy?n, d?c quy?n nhà nu?c, tác d?ng hai m?t c?a chúng trong n?n kinh t? th? tru?ng. N?i dung th? nam là kinh t? th? tru?ng d?nh hu?ng XHCN Vi?t Nam, bao g?m khái ni?m, tính t?t y?u, d?c di?m và nh?ng v?n d? c?p thi?t ph?i hoàn thi?n. N?i dung th? sáu là công nghi?p hóa, hi?n d?i hóa và h?i nh?p qu?c t? c?a Vi?t Nam, bao g?m các khái ni?m co b?n, n?i dung, di?u ki?n và d?nh hu?ng th?c hi?n co b?n.Marx-Lenin Political Economy3PHI1002Ch? nghia xã h?i khoa h?cH?c ph?n có 7 chuong, g?m nh?ng tri th?c lý lu?n v? ch? nghia xã h?i khoa h?c và con du?ng di lên ch? nghia xã h?i ? Vi?t Nam. H?c ph?n Ch? nghia xã h?i khoa h?c cung c?p cho ngu?i h?c: d?i tu?ng, m?c dích, yêu c?u, phuong pháp h?c t?p, nghiên c?u môn h?c; quá trình hình thành, phát tri?n CNXHKH; s? m?nh l?ch s? c?a giai c?p công nhân; CNXH và các v?n d? xã h?i, giai c?p, dân t?c, tôn giáo trong th?i k? quá d? lên CNXH.Scientific Socialism4HIS1001L?ch s? Ð?ng C?ng s?n Vi?t NamH?c ph?n nh?m trang b? cho sinh viên s? hi?u bi?t v? d?i tu?ng, m?c dích, nhi?m v?, phuong pháp nghiên c?u, h?c t?p môn L?ch s? Ð?ng và nh?ng ki?n th?c co b?n, c?t lõi, h? th?ng v? s? ra d?i c?a Ðàng (1920-1930), quá trình Ð?ng lãnh d?o cu?c d?u tranh giành chính quy?n (1930-1945), lãnh d?o hai cu?c kháng chi?n ch?ng th?c dân Pháp và d? qu?c M?, hoàn thành gi?i phóng dân t?c, th?ng nh?t d?t nu?c (1945-1975), lãnh d?o c? nu?c quá d? lên ch? nghia xã h?i và ti?n hành công cu?c d?i m?i. Qua dó, kh?ng d?nh các thành công, nêu lên h?n ch?, t?ng k?t kinh nghi?m v? s? lãnh d?o c?a Ð?ng d? giúp ngu?i h?c nâng cao nh?n th?c, ni?m tin v?i Ð?ng và kh? nang v?n d?ng ki?n th?c dã h?c vào th?c ti?n công tác.Revolutionary Guidelines of Vietnam Communist Party5POL1001Tu tu?ng H? Chí MinhH?c ph?n trang b? cho sinh viên ki?n th?c có tính h? th?ng v? d?i tu?ng, phuong pháp nghiên c?u và ý nghia h?c t?p v? tu tu?ng, d?o d?c, giá tr? van hóa, tác phong H? Chí Minh. Giúp sinh viên hi?u rõ v? h? th?ng quan di?m c?a H? Chí Minh v? nh?ng v?n d? l?n c?a cách m?ng Vi?t Nam, t? cách m?ng dân t?c dân ch? nhân dân, d?n cách m?ng xã h?i ch? nghia v?i m?c tiêu cao c? là gi?i phóng dân t?c, gi?i phóng giai c?p và gi?i phóng con ngu?i.Ho Chi Minh's Ideology 6ISV1019Nh?p môn công ngh? s? và ?ng d?ng trí tu? nhân t?oH?c ph?n cung c?p cho sinh viên các ki?n th?c n?n t?ng v? công ngh? s? và trí tu? nhân t?o; các k? nang s? d?ng m?t s? công c? s? và AI co b?n trong h?c t?p, nghiên c?u và cu?c s?ng; d?ng th?i hình thành nh?n th?c v? vai trò và tác d?ng c?a công ngh? s? và AI trong k? nguyên s?.Introduction to Digital Technology and Artificial Intelligence Applications7THL1057Nhà nu?c và pháp lu?t d?i cuong H?c ph?n có hai thành ph?n chính. Ph?n d?u tiên gi?i thi?u t?ng quan v? Nhà nu?c cùng các khái ni?m pháp lý co b?n, ngu?n g?c c?u trúc và ch?c nang c?a h? th?ng pháp lu?t Vi?t Nam, sau dó d? c?p d?n các d?c di?m c?a th? ch? nhà nu?c và pháp lu?t Vi?t Nam. Ph?n th? hai s? gi?i thi?u m?t s? ngành lu?t nhu Lu?t Hi?n pháp, B? lu?t Dân s? và B? lu?t Hình s? v.v. N?i dung ch? y?u có ngu?n t? hai h?c li?u b?t bu?c s? [1] và s? [2], tuy nhiên các nghiên c?u m?i và van b?n pháp lu?t m?i có hi?u l?c cung s? du?c s? d?ng d? c?p nh?t thông tin. Giáo viên và sinh viên có th? tra c?u các tài li?u này trên internet, m?c Thu vi?n pháp lu?t. S? tìm du?c các b?n b?ng ti?ng Vi?t và ti?ng Anh. Giáo viên có th? hu?ng d?n sinh viên tra c?u và cách s? d?ng các van b?n lu?t này.State and General Law8ISV1020K? nang b? tr? 1 (*)Soft skills 1ISV1023K? nang b? tr? 2 (*)Soft skills 2ISV1024K? nang b? tr? 3 (*)Soft skills 39FLF1108Ti?ng Anh B2 (**)This course provides students with knowledge of English vocabulary and grammar at B2 level corresponding to the competences defined by the Common European Framework of Reference for Languages (CEFR). This course also provides students opportunities to practice and improve their listening, speaking, reading and writing skills so that they can become independent English users in everyday and academic contexts. Students will have many opportunities to use knowledge and skills learnt from the courses in their later study or career.English B210PES1001Giáo d?c th? ch?t (*)      Môn h?c trang b? cho sinh viên nh?ng ki?n th?c co b?n v? phuong pháp t?p luy?n th? d?c th? thao, các quá trình hình thành k? nang, k? x?o v?n d?ng và s? phát tri?n c?a các t? ch?t th? l?c, giáo d?c d?o d?c, ý th?c t? ch?c k? lu?t d? không ng?ng phát tri?n con ngu?i cân d?i toàn di?n, nâng cao hi?u qu? h?c t?p lao d?ng và th?c hành tay ngh?. Ngoài nh?ng bài t?p kh?i d?ng co b?n, h?c ph?n cung c?p nh?ng ki?n th?c v? các h?c ph?n th? thao nhu c?u lông, bóng bàn..
+Physical Education11CME1001Giáo d?c qu?c phòng - an ninh (*)      Chuong trình giáo d?c Qu?c phòng - An ninh dùng cho sinh viên d?i h?c, nh?m: 
+      Giáo d?c trí th?c tr? ki?n th?c co b?n v? du?ng l?i qu?c phòng, an ninh c?a Ð?ng và công tác qu?n lý nhà nu?c v? qu?c phòng, an ninh; v? truy?n th?ng d?u tranh ch?ng ngo?i xâm c?a dân t?c, v? ngh? thu?t quân s? Vi?t Nam; v? chi?n lu?c "di?n bi?n hòa bình", b?o lo?n l?t d? c?a các th? l?c thù d?ch d?i v?i cách m?ng Vi?t Nam. Trang b? k? nang quân s?, an ninh c?n thi?t dáp ?ng yêu c?u xây d?ng, c?ng c? n?n qu?c phòng toàn dân, an ninh nhân dân, s?n sàng b?o v? T? qu?c Vi?t Nam xã h?i ch? nghia. 
+      Môn h?c GDQP-AN góp ph?n giáo d?c toàn di?n cho h?c sinh, sinh viên v? lòng yêu nu?c, yêu ch? nghia xã h?i, ni?m t? hào và s? trân tr?ng d?i v?i truy?n th?ng d?u tranh ch?ng ngo?i xâm c?a dân t?c, c?a các l?c lu?ng vu trang nhân dân Vi?t Nam; có ý th?c c?nh giác tru?c âm muu th? do?n c?a các th? l?c thù d?ch; có ki?n th?c co b?n v? du?ng l?i qu?c phòng, an ninh và công tác qu?n lý nhà nu?c v? qu?c phòng, an ninh; có k? nang quân s?, an ninh c?n thi?t d? tham gia vào s? nghi?p xây d?ng, c?ng c? n?n qu?c phòng toàn dân, an ninh nhân dân, s?n sàng b?o v? T? qu?c Vi?t Nam xã h?i ch? nghia.
+National Defence EducationIIKh?i ki?n th?c theo linh v?cII. 1H?c ph?n b?t bu?c12ISV1015Nh?p môn ngành Công ngh? tài chính và Kinh doanh s?      Khóa h?c này cung c?p cho sinh viên nh?ng khái ni?m và hi?u bi?t co b?n, t?ng quan v? công ngh? tài chính và Kinh doanh s?. Sinh viên s? du?c d?y các khái ni?m co b?n trong công ngh? tài chính và Kinh doanh s?. Sinh viên nên hi?u nh?ng d?ng l?c d?ng sau s? tr?i d?y c?a FinTech và Kinh doanh s?. Sinh viên cung du?c thông báo v? các co h?i vi?c làm trong linh v?c công ngh? tài chính và kinh doanh k? thu?t s?.
+Introduction to FinTech and Digital Business13ISV2008Ki thu?t l?p trình H?c ph?n cung c?p cho sinh viên nh?ng khái ni?m t?ng quan v? k? thu?t l?p trình. Cách th?c qu?n lý b? nh? trong l?p trình, cách vi?t mã ngu?n hi?u qu?, phong cách l?p trình, cách kh? d? qu?. Ð?ng th?i qua dây gi?i thi?u các c?u trúc d? li?u co b?n, k? thu?t l?p trình phòng ng?a và k? thu?t g? l?i khi chuong trình phát sinh l?i. Bên c?nh dó tang cu?ng tính th?c hành cho sinh viên d? sinh viên có co h?i rèn luy?n k? nang l?p trình trên các ngôn ng? l?p trình co b?n và ph? bi?n nhu C và C++. Qua môn h?c sinh viên có nh?ng ki?n th?c co b?n v? l?p trình, hi?u rõ b?n ch?t m?t chuong trình vi?t code nhu th? nào là d?t hi?u qua cao. Bên c?nh dó sinh viên c?n rèn luy?n k? nang vi?t code theo chu?n d? có nh?ng s?n ph?m d?t chu?n c?a các doanh nghi?p yêu c?u. Ðây là m?t trong nh?ng môn h?c n?n t?ng v? l?p trình cho sinh viên h?c nh?ng ngôn ng? l?p trình nâng cao sau này và ki?n th?c co b?n d? phát tri?n nh?ng ?ng d?ng chuyên sâu nâng cao cho IoT, phân tích d? li?u, phân tích tài chính, và các ?ng d?ng khác.Programming Techniques14?Toán cao c?p M?c tiêu chính c?a h?c ph?n này là cung c?p cho sinh viên các phuong pháp d?nh lu?ng toán h?c và cách ti?p c?n khoa h?c hon trong vi?c mô hình hóa hành vi kinh doanh và kinh t?.
+V? ki?n ??th?c, sinh viên c?n n?m v?ng các ch? d? co b?n trong toán h?c cao c?p nhu nghiên c?u hàm s?, d?i s? tuy?n tính, phép tính vi phân và tích phân, dãy s? và chu?i s?, l?p trình tuy?n tính; hi?u và áp d?ng các ch? d? này d? gi?i quy?t m?t s? ?ng d?ng co b?n c?a toán h?c trong kinh doanh và tài chính; có kh? nang nh?n bi?t, phân tích, u?c lu?ng và gi?i quy?t v?n d?.
+V? k? nang và thái d?, sinh viên có th? phát tri?n hon n?a kh? nang tu duy và suy lu?n logic và có h? th?ng, k? nang tính toán; hi?u t?m quan tr?ng và nh?n th?c du?c vi?c áp d?ng toán h?c vào các v?n d? th?c t?.Advanced mathematics15?Lí thuy?t xác su?t và th?ng kê toánM?c tiêu chính c?a h?c ph?n này là cung c?p cho sinh viên các phuong pháp th?ng kê co b?n du?c s? d?ng trong vi?c thu th?p và phân tích d? li?u, làm co s? d? dua ra quy?t d?nh trong kinh doanh; giúp sinh viên h?c cách s? d?ng ph?n m?m máy tính d? x? lý d? li?u (ví d?: Excel), hi?u và s? d?ng k?t qu? do ph?n m?m cung c?p.
+V? ki?n ??th?c, sinh viên c?n hi?u du?c các ch? d? co b?n trong lý thuy?t xác su?t và th?ng kê nhu các phuong pháp thu th?p và hi?n th? d? li?u, các công th?c co b?n d? tính toán xác su?t, lu?t phân ph?i xác su?t c?a các bi?n ng?u nhiên, phuong pháp l?y m?u, u?c lu?ng và ki?m d?nh tham s?, tuong quan và h?i quy tuy?n tính don gi?n; hi?u và áp d?ng các ch? d? này d? gi?i quy?t m?t s? v?n d? co b?n v? tính toán xác su?t và th?ng kê trong kinh doanh và tài chính; có kh? nang nh?n bi?t, phân tích, u?c lu?ng và gi?i quy?t v?n d?.
+V? k? nang và thái d?, sinh viên có th? phát tri?n hon n?a kh? nang tu duy và suy lu?n logic và có h? th?ng, k? nang tính toán; hi?u du?c t?m quan tr?ng và nh?n th?c du?c vi?c áp d?ng lý thuy?t xác su?t và th?ng kê vào các v?n d? th?c t?.Theory of Probability and Mathematical Statistics16ISV2011Phát tri?n b?n thân và tính chuyên nghi?pH?c ph?n du?c thi?t k? nh?m trang b? cho ngu?i h?c nh?ng ki?n th?c co b?n và nâng cao bao g?m c? lý thuy?t và th?c hành v? phát tri?n s? nghi?p và các k? nang c?n thi?t d? phát tri?n s? nghi?p trong tuong lai. H?c ph?n giúp ngu?i h?c có kh? nang áp d?ng lý thuy?t vào th?c t? và khám phá s? sáng t?o trong quá trình nghiên c?u và làm vi?c v?i các v?n d? liên quan d?n phát tri?n s? nghi?p. Các n?i dung phát tri?n s? nghi?p du?c bao g?m trong h?c ph?n này bao g?m phát tri?n t?m nhìn v? s? thành công cá nhân; nh?n th?c v? b?n thân và c?m xúc; xác d?nh nang l?c, s? thích, k? nang và giá tr? cá nhân; ngu?n d?ng l?c cá nhân; qu?n lý th?i gian và tài chính cá nhân; xây d?ng các k? nang giao ti?p và xây d?ng m?i quan h? lành m?nh và tích c?c v?i ngu?i khác. Hi?u và áp d?ng nh?ng khái ni?m co b?n v? phát tri?n ngh? nghi?p, giúp ngu?i h?c có cái nhìn toàn di?n v? s? phát tri?n trong linh v?c công vi?c. Có kh? nang xây d?ng k? ho?ch và chu?n b? các bu?c d?u tiên cho s? nghi?p cá nhân, giúp ngu?i h?c có s? chu?n b? t?t nh?t cho tuong lai.Personal Development and Career Management17ISV1014Nh?p môn kinh t?Môn h?c Nh?p môn Kinh t? g?m hai ph?n chính: Kinh t? vi mô và kinh t? vi mô. Kinh t? vi mô giúp sinh viên n?m v?ng các nguyên lý kinh t? c?t lõi, t? dó gi?i thích lý do t?i sao cá nhân, công ty và chính ph? ra quy?t d?nh, và cách t?n d?ng t?i da ngu?n l?c d? có quy?t d?nh t?t hon. Các nguyên lý này cung c?p n?n t?ng cho vi?c ra quy?t d?nh hi?u qu?, dù là ngu?i tiêu dùng, qu?n lý, hay nhà ho?ch d?nh chính sách. Kinh t? vi mô trang b? lý thuy?t c?n thi?t d? hi?u và bình lu?n các quy?t d?nh c?a chính ph?, ngân hàng trung uong, và khu v?c tu nhân. Hi?u rõ lý thuy?t kinh t? vi mô giúp b?n n?m b?t các v?n d? nhu ki?m soát l?m phát, c?t gi?m thu?, hay mua l?i n? x?u.Introduction to EconomicsIIIKh?i ki?n th?c theo kh?i ngànhIII.1H?c ph?n b?t bu?c18ISV2012T? ch?c và qu?n tr? kinh doanh      H?c ph?n này cung c?p ki?n th?c v? vai trò c?a qu?n lí d?i v?i vi?c d?t du?c thành công và các m?c tiêu c?a t? ch?c, d?c bi?t là trong môi tru?ng kinh doanh c?nh tranh và toàn c?u hóa. Trong b?i c?nh môi tru?ng nói trên, hi?u qu?, hi?u su?t ho?t d?ng, phát tri?n b?n v?ng và kh? nang c?nh tranh tr? thành nh?ng y?u t? c?n có trong qu?n lí và d?i v?i b?t k? t? ch?c nào. M?c tiêu c?a h?c ph?n này là th?o lu?n các ch? d? v? qu?n lí bao g?m nh?ng n?i dung nh?p môn v? kinh doanh và qu?n lí trong t? ch?c, các vai trò và k? nang m?t nhà qu?n lí c?n có, lí thuy?t v? t? ch?c và hành vi, các ch?c nang c?a qu?n lí, trách nhi?m xã h?i và d?o d?c c?a doanh nghi?p, và môi tru?ng và nh?ng thay d?i v? môi tru?ng d?i v?i t? ch?c.
+      Business Organization and Management19ISV2013Kinh t? lu?ng      H?c ph?n gi?i thi?u cho sinh viên v? các phuong pháp h?i quy trong phân tích d? li?u kinh t? và kinh doanh. H?c ph?n nh?n m?nh c? hai phuong di?n lí thuy?t và th?c hành c?a vi?c phân tích th?ng kê, chú tr?ng t?i các ki thu?t dánh giá, u?c lu?ng các mô hình kinh t? nhi?u ki?u lo?i cung nhu các ki thu?t ki?m d?nh mà các nhà kinh t? quan tâm. M?c tiêu d?t ra là giúp cho sinh viên phát tri?n du?c m?t n?n t?ng lí thuy?t v?ng ch?c ? m?c d? kinh t? lu?ng nh?p môn, phát tri?n kh? nang tri?n khai các ki thu?t và kh? nang dánh giá phê phán các nghiên c?u th?c nghi?m trong phân tích kinh t?.
+Econometrics20ISV2014Tài chính can b?n      H?c ph?n này xem xét các v?n d? quan tr?ng trong tài chính doanh nghi?p t? quan di?m c?a các nhà qu?n lí tài chính, nh?ng ngu?i có trách nhi?m ra các quy?t d?nh d?u tu và tài chính quan tr?ng. Khái ni?m v? giá tr? hi?n t?i ròng du?c s? d?ng d? phân tích vi?c các quy?t d?nh d?u tu và tài chính tuong tác có ?nh hu?ng th? nào d?n giá tr? c?a công ty.
+      M?t ph?n c?a h?c ph?n bao g?m ho?ch d?nh ngân sách v?n, d?u tiên không có s? không ch?c ch?n, và sau dó trong s? hi?n di?n c?a s? không ch?c ch?n. H?c ph?n này cung bao g?m vi?c xem xét chính sách c? t?c và tính hi?u qu? c?a th? tru?ng v?n, có liên quan d?n m?c tiêu t?i da hóa giá tr? c?a công ty.
+      Chúng ta nh?n m?nh d?n s? phát tri?n các k? nang gi?i quy?t v?n d? d?a trên m?t s? hi?u bi?t t?t v? môi tru?ng kinh doanh, không nhu lí thuy?t thu?n túy ho?c các bài t?p toàn con s?. Do ý nghia th?c t? và d? minh h?a cho lí thuy?t có liên quan, chúng ta s? th?o lu?n v? các ví d? và tình hu?ng.
+Fundamentals of Finance21ISV2015Nguyên lí K? toán      The main aim of this module is to provide students have a sound understanding of  the techniques of double entry accounting and can apply its  principles in  recording transactions, adjusting financial records and preparing non- complex financial statements. On completeion this module, you will be:
+      To APPLY  proficiently the double entry accounting techniques and the maintainance of accounting records,
+      To UNDERSTAND how to correct ommisions  and errors in accounting records  and financial statements;
+      To UNDERSTAND the  components of financial statements and prepare and present non- complex financial statements  for sole traders, partnership and limited companies
+      To CREATE critical thinking and analytical skills that will assist in problem-solving and evaluation of financial dataPrinciples of Accounting22ISV2016Co s? d? li?uH?c ph?n này gi?i thi?u v? co s? thi?t k? và tri?n khai co s? d? li?u và h? th?ng qu?n lý co s? d? li?u. H?c ph?n s? d? c?p d?n các ngôn ng? lý thuy?t và th?c hành dã du?c phát tri?n cho co s? d? li?u quan h?, tri?n khai và t?i uu hóa chúng.Databases 23ISV3010Ð? án Co s?Trang b? cho ngu?i h?c nh?ng ki?n th?c co b?n khi xây d?ng báo cáo t?ng quan v? m?t v?n d? (bài toán) chuyên môn d?t ra trong ngành Công ngh? tài chính và Kinh doanh s? t? di?u ki?n th?c ti?n ho?c t? yêu c?u c?a các bên liên quan. T? dó d? xu?t du?c các n?i dung (ho?c nhi?m v? chính) d? gi?i quy?t bài toán d?t ra.
+M?c tiêu c? th?:
+- Trang b? ki?n th?c v? k? nang và phuong pháp tìm ki?m tài li?u liên quan t?i v?n d? (bài toán) chuyên môn d?t ra trong ngành FDB ho?c các ngành liên quan.
+- Trang b? ki?n th?c v? k? nang t?ng h?p, phân tích và xây d?ng báo cáo t?ng quan v? m?t v?n d? (bài toán) chuyên môn d?t ra, d?ng th?i d? xu?t nhi?m v? d? gi?i quy?t v?n d? d?t ra trong ngành FDB.
+- Rèn luy?n tính ch? d?ng, tích c?c, trách nhi?m trong t? nghiên c?u, làm vi?c nhóm, làm vi?c d?c l?p.
+Project Basics 24ISV3017Ti?p c?n Doanh nghi?pN?i dung h?c ph?n bao g?m ki?n th?c co b?n v? doanh nghi?p, lo?i hình doanh nghi?p, co c?u t? ch?c c?a doanh nghi?p, ho?t d?ng s?n xu?t, kinh doanh c?a doanh nghi?p và nh?ng ki?n th?c, k? nang ngh? nghi?p d? sinh viên có kh? nang di?u tra, kh?o sát t?ng quan và th? nghi?m, d? xu?t hu?ng c?i ti?n, công c? c?i ti?n v? co c?u t? ch?c, ho?t d?ng, v? s?n ph?m, d?ch v?, quy trình, công c?, ... c?a các don v? ph?i h?p bao g?m doanh nghi?p, co quan, don v?, vi?n nghiên c?u, trung tâm nghiên c?u, ....Enterprise approachIII. 2H?c ph?n t? ch?n (ch?n 1 h?c ph?n 3 tín ch?)25ISV2017Thi?t k? và phát tri?n ?ng d?ng webH?c ph?n là trang b? cho sinh viên các phuong pháp xây d?ng m?t website s? d?ng HTML, CSS và Javascript.Web Design and Development26ISV2010Lãnh d?o và xây d?ng d?i ngu      Ð? phát tri?n m?t phong cách lãnh d?o thành công, nhu b?t c? vi?c nào khác, c?n ph?i nâng cao tính chuyên nghi?p và s? thành th?o. Ð? có du?c s? thành th?o m?c d? cao c?n ph?i du?c dào t?o, giáo d?c, ph?i luôn n? l?c và tích luy kinh nghi?m. Các nhà lãnh d?o không ph?i sinh ra dã là nhà lãnh d?o, d? tr? thành nhà lãnh d?o h? c?n ph?i luôn phát tri?n các ki nang lãnh d?o. H?c ph?n này giúp phát tri?n các hi?u bi?t lí thuy?t, d?ng th?i giúp n?m b?t du?c các ki nang và n?i dung c?n thi?t d? tr? thành m?t nhà lãnh d?o chuyên nghi?p và hi?u qu?. Ð?c bi?t, h?c ph?n  cung c?p cho sinh viên các nguyên lí lãnh d?o và xây d?ng nhóm làm vi?c, giúp sinh viên hoàn thi?n kh? nang ?ng d?ng các nguyên lí này vào tình hu?ng th?c t?. H?c ph?n cung cung c?p các bài t?p nh?m phát tri?n các ki nang xây d?ng nhóm làm vi?c.Leadership and Team Building27ISV3009Kh?i nghi?pH?c ph?n kh?i nghi?p là m?t trong nh?ng môn h?c chuyên ngành quan tr?ng và trang b? nh?ng ki?n th?c co b?n v? ý tu?ng kinh doanh, doanh nhân, th? tru?ng, tài chính giúp ngu?i h?c có tu duy v? kh?i nghi?p, tu duy doanh nhân, nh?n th?c du?c ý tu?ng kinh doanh, th? tru?ng, c?u thành c?a b?n k? ho?ch kinh doanh, mô hình doanh nghi?p phù h?p. H?c ph?n giúp ngu?i h?c hoàn thi?n k? nang phân tích, dánh giá, t?ng h?p và vi?t báo cáo, qu?n tr? và ki?m soát r?i ro trong kinh doanh.Entrepreneurship28ISV2044 Công ngh? và Xã h?iHi?u du?c m?i quan h? tuong h? gi?a công ngh? và xã h?i, bao g?m cách công ngh? d?nh hình xã h?i và cách xã h?i ?nh hu?ng d?n s? phát tri?n công ngh?. Phân tích tác d?ng c?a công ngh? d?n kinh t?, van hóa, chính tr?, môi tru?ng, và d?o d?c trong b?i c?nh Vi?t Nam và toàn c?u. Phân tích tính liên ngành và áp d?ng các khái ni?m xã h?i h?c, l?ch s?, và d?o d?c vào các v?n d? công ngh?; d? xu?t các gi?i pháp công ngh? b?n v?ng, công b?ng, và phù h?p v?i m?c tiêu chuy?n d?i s? qu?c gia c?a Vi?t Nam.Technology and SocietyComputer architecture and industrial communication networksIVKh?i ki?n th?c theo nhóm ngànhIV. 1H?c ph?n b?t bu?c (18)29INS3274Ngôn ng? l?p trình cho Khoa h?c d? li?u      This course introduces students to the vast field of Artificial Intelligence (AI), emphasizing its use to solve real-world problems. Students will be trained to get a basic and solid understanding of various fundamental topics of AI, including searching, knowledge representation and reasoning, rule-based systems, and machine learning. This course is also an opportunity for students to discover AI-based technologies. It should review how companies have incorporated AI techniques to enhance traditional business applications. Exposure to a logic programming language (PROLOG) or another AI language would benefit students. On completing this module, students should relate what they have learned to AI's impact on society.
+Programming Language for Data Science30INS3080Trí tu? nhân t?o      This course covers various topics, from problem-solving through uninformed and informed search techniques to constraint satisfaction problems and adversarial game search. It progresses to knowledge representation and reasoning using propositional and first-order logic, followed by machine learning concepts such as linear classification, KNN, and clustering with K-means. Deep learning aspects include Perceptron, Multilayer Perceptron (MLP), Feedforward Neural Networks (FFNN), Convolutional Neural Networks (CNN), and Recurrent Neural Networks (RNN). The course culminates in project presentations showcasing AI-based technologies, preparing students for a comprehensive review before the final exam.Artificial Intelligence31INS3254Nh?p môn Khoa h?c d? li?u      Data science consists of a wide range of data analysis techniques that can be applied to large datasets to discover patterns, trends and other forms of knowledge embedded in the data. In the commercial world, data science is often conducted on enterprise data stored in relational databases to help managers make informed decisions so as keep businesses competitive and attuned to changing market conditions. With the recent advances in data generation and collection, new data types such as text, Web, spatial, and temporal data have emerged creating new opportunities for science knowledge from data for business intelligence.
+      This course provides an introduction to the fundamental issues and basic techniques of data science. The topics covered include data science process, data preprocessing, data science techniques and data science evaluation. In particular, the use of data science in support business intelligence and decision making will be covered through labs, projects and case studies.
+      Students are expected to learn data science and its use in business intelligence through acquiring the basic data science concepts and techniques, using them to explore data, and deriving useful knowledge patterns from the data through hands-on programming and experimentation that involve some industry strength data science software packages.
+Introduction to Data Science32INS3056Mô hình hóa và thi?t k? các h? th?ng thông tin      This course promotes student's knowledge and understanding of the process of developing information systems; develops an understanding of various approaches in developing information systems; provides the students with the knowledge of various techniques and tools used in the process of information systems planning and requirements analysis; develops skills in certain fundamental techniques of information systems planning and analysis.
+      For skills and attitude, students can develop further on the capacity of thinking and deducing logically and systematically, computing skills; understand the importance and be aware of applying mathematics to real-world problems
+Information system modeling and design33INS3028Qu?n tr? r?i ro và b?o hi?m      Upon completion of this subject, students should be able to (1) Understand the fundamentals of risk, (2) measures and strategies to defend the organizations against risks. Students will get quantitative skills, including the ability to use powerful mathematical techniques such as optimization, probability theory, and statistical analysis for many complex investment problems in real-life situations. 
+Risk Management and Insurance 34INE3060Thuong m?i di?n t?      This course provides students with the basic of Electronic commerce (EC), the models in EC, and online transactions. This course also provided students with techniques in applying EC tools, technologies, payment system and security in EC transaction. This course will also introduce to students about the EC promoting and E-Retailing.
+E-CommerceIV.2H?c ph?n t? ch?n (ch?n 1 h?c ph?n 3 tín ch? và 1 h?c ph?n 2 tín ch?)35INS2060Ð?i m?i công ngh? thông tin và kinh doanh      This course is designed to provide students with understandings and insights about how innovation affects the competitive dynamics of markets, how firms can strategically manage innovation, and how firms can implement their innovation strategies to maximize their likelihood of success. It covers the foundations and implications of the dynamics of innovation; the process of crafting the firm's strategic direction and formulating its innovation strategy including project selection, collaboration strategies and strategies for protecting the firm's property rights; and the process of implementing innovation, the management of new product development processes, the construction and management of new product development processes and teams.
+      IT and Business Innovation36INS2023Qu?n tr? ho?t d?ng      Basically, operations management covers all aspects of the process of transforming inputs into outputs of finished goods or services. Operations management coordinates all the resources needed to produce the final product (R. Dan Reid, Nada R. Sanders, 2010), including (i) designing the products and processes, designing work methods to make the products (ii) forecasting market demands, (iii) deciding what resources are needed to produce products, (iv) planning productions and scheduling staffs and equipment, (v) managing inventory; controlling overall quality. 
+      At the end of the course, students will have a fair understanding of the role Operations Management plays in business processes.Operations Management37INS3061Các h? th?ng thông tin doanh nghi?p The main aim of this module is to provide students with issues related to understand and build business information systems. 
+For knowledge, this module provides students with knowledge about management and management information systems in enterprises. It focuses specifically on issues related to organization building and system designing for enterprise. In the module, students will learn about the relationship between organization's goal and how to design an information system to serves this goal.
+For skills and attitude, the module also helps students build skills to identify and solve problems arising in the business process through practice with a specific ERP system
+Enterprise Information Systems38INS3050C?u trúc d? li?u và gi?i thu?t      The goal of this module is to teach students how to design algorithms, block diagrams of algorithms, and know how to analyze the complexity of algorithms. In addition, understand basic data structures such as arrays, singly linked lists, binary search, graphs, and sorting algorithms. Students understand the importance of algorithms in building and developing software in enterprises.
+      In terms of skills and attitudes, students also improve their ability to think and reason logically about algorithm design, understand the importance and consciously apply algorithms to solve real problems when developing software.
+Data Structures and Algorithms39INS3021Qu?n tr? chu?i cung ?ng toàn c?u      Global Supply Chain Management focuses on the logistics, operations management, and purchasing. The course provides an insight of how to manage material and information flow in a supply chain from a global context. Managers aim to provide the highest degree of customer satisfaction at its lowest possible cost. Supply chain management requires the commitment of companies and partners to coordinate closely in generating and taking orders from different global sources. They eventually create an extensive network of global enterprises.
+      Global Supply Chain Management40INS2057Quy?n s? h?u trí tu?      The course provides fundamental knowledge about intellectual property rights. Additionally, this course also gives students knowledge about commercial transactions on subjects of intellectual property rights. The course consists of four main sections. The first section provides an overview of sources of law and the legal system, the second focuses on law of essential subjects of intellectual property, the third provides general knowledge on commercial transactions on subjects of intellectual property rights, the last concentrates on resolving IPR related disputes.
+Intellectual Property Rights41INS2060Qu?n tr? quan h? khách hàng      This course is designed to provide students with understandings and insights about how innovation affects the competitive dynamics of markets, how firms can strategically manage innovation, and how firms can implement their innovation strategies to maximize their likelihood of success. It covers the foundations and implications of the dynamics of innovation; the process of crafting the firm's strategic direction and formulating its innovation strategy including project selection, collaboration strategies and strategies for protecting the firm's property rights; and the process of implementing innovation, the management of new product development processes, the construction and management of new product development processes and teams.
+   Customer Relationship Management42INS3173Marketing và truy?n thông       The objective of this module is to provide students with the basic principles for making and understanding a Social Media Marketing  drawing; including the concepts of to task of understanding rapidly evolving social media and its users. In addition, the course also provides students the skills to understand and integrate Industry 4.0 technologies and digital implications alongside the foundations of marketing theory and practice.
+Marketing and MediaINS3209Ki nang s? và d?i m?i sáng t?o       This course provides students with a working knowledge of the principles and best practices for managing customer relationships that result in unsolicited testimonials and relationship annuities. Students learn how to quantify customer orientation and how to develop relationship-driven customer management systems based on the judicious use of resources born from a decisive strategic plan. Topics include customer profiling, market segmentation, customer service, retention, relational databases, and CRM software. Students are encouraged to participate in discussions on current and generally unpredictable trends, return on investment from sales and marketing expenditures, and how popular myths propel the uninitiated to obscurity and extinction. The course is intended for students and business professionals who have taken one or more courses in personal selling, marketing, market research, product development, the physiology of why people buy, and advertising.
+Digital Skills and InnovationVKh?i ki?n th?c ngành V.1Các h?c ph?n b?t bu?c (17)43INS3273     Tài chính doanh nghi?p      This course examines important issues in corporate finance from the perspective of financial managers who are responsible for making significant investment and financing decisions. The concept of net present value is used to analyze how investment and financing decisions interact to affect the value of the firm. 
+      A large portion of the course covers capital budgeting, first without uncertainty. The course also includes a treatment of dividend policy, as they relate to the value-maximization objective of the firm.
+      We emphasize the development of problem-solving skills based on a good understanding of the business environment as opposed to pure theorizing or mindless numbers exercises. Because of the practical importance of the material and as an illustration of the relevant theory, we will discuss examples and cases.
+Corporate Finance44INS3068Các quy trình và công ngh? thanh toán di?n t?      Payments are a big part of our personal and business lives. "Under the hood" of payment transactions are the products, the companies, the legal framework, the technology we rely on to facilitate the timely and uninterrupted exchange of value from one entity to another. In times of crisis, the importance of having a robust, efficient, and secure national and even global payment systems that market participants can rely on is even more pronounced.
+      Payment , both small and large value transactions, is marked by a rapid shift from paper-based to electronic. This course "e-Payment: Processes and Solutions" takes a unique, integrated look at the payment/e-payment landscape, viewing consumer, business and wholesale payments as a continuum. It presents a description of the changing environment and delineates the dynamic e-payment scene, helping us understand the possibilities as well as the limits to change. It covers payments for individuals, organizations and banks, and all of their possible permutations.
+E-Payment Processes & Technology45FIB3005Ð?u tu và qu?n lí danh m?c d?u tu      This course will provide you with the theoretical foundation of and practical skills in modern investment analysis and portfolio management. It focuses on the investment environment and the investment process. The environment includes the types of marketable securities that exist and where and how they are bought and sold. The investment process focuses on how an investor should proceed in making decisions about what marketable securities to invest in, how to allocate the assets and the timing of the investments. 
+      For knowledge, students should be able to grasp topics in investment such as returns and risks; understand how to build a portfolio through fundamental and technical analysis, and how to evaluate the investment performance; apply different models to analyze securities.
+      For skill and attitude, students can develop further on the capacity of thinking and deducing logically; understand the importance of investment in real life and how to invest effectively.
+      Investment and Portfolio Management46INS1076Phuong pháp nghiên c?u cho Khoa h?c t? nhiên và Công ngh?      The main aim of this module is to provide students with some fundamental principles of research methodology in general and in IT setting in particular (including related fields such as Information Technology, Management Information Systems, Informatics, Computer Engineering, Data, and Business Analytics); as well as with the introduction of research projects and practical study cases which help students in formulating a research topic and research design in IT and related fields.
+Methodology of Natural Science and TechnologyINS3062Các nguyên lí an toàn thông tin      Topic 1: Introduction to information security
+      Establishes the foundation for understanding the field of information security by defining key terms, explaining essential concepts, and reviewing the origins of the field
+      Topic 2: The need for security
+      Examines the business drivers behind the design process of information security analysis, the various threats facing organizations, the methods for ranking and prioritizing these threats, the types of attacks that could result from them with affects to organization's information systems, and key principles of information security
+      Topic 3: Planning for security
+      Presents a number of widely accepted security models and frameworks, best business practices and standards of due care and due diligence, an overview of the development of security policy with details on the major components, scope, and target audience for each level of security policy, data classification schemes, the security education training and awareness (SETA) program, and the planning process that supports business continuity, disaster recovery, and incident response
+      Topic 4: Risk management
+      Describes how to conduct a fundamental information security assessment, the various types of control mechanisms, the steps involved in performing the initial risk assessment, the risk management process, the risk analysis and various types of feasibility analyses
+      Topic 5: Security technology: Firewalls and VPNs
+      Provides a detailed overview of the configuration and use of technologies designed to segregate the organization's systems from the insecure Internet with the various definitions and categorizations of firewall technologies and the architectures under which firewalls may be deployed, the rules and guidelines associated with the proper configuration and use firewalls, remote dial-up services and the security precautions necessary to secure access points for organizations still deploying this older technology, content-filtering capabilities and considerations, and technologies designed to provide remote access to authorized users through virtual private networks
+      Topic 6: Security technology: Intrusion detection and prevention systems, and other security tools
+      Continues the discussion of security technologies by examining the concept of intrusion and the technologies necessary to prevent, detect, react to, and recover from intrusions: specific types of intrusion detection and prevention systems (IDPSs) - the host IDPS, network IDPS, and application IDPS, their respective configurations and uses, specialized detection technologies designed to entice attackers into decoy systems (and thus far away from critical systems) or simply to identify the attackers' entry into these decoy areas (honeypots, honeynets, and padded cell systems), trace-back systems designed to track down the true addresses of attackers who were lured into decoy systems, key security tools that can be used to examine the current state of the organization's systems and identify potential vulnerabilities or weaknesses in its overall security posture, and access control devices commonly deployed by modern operating systems and new technologies in the area of biometrics that can provide strong authentication to existing implementations
+      Topic 7: Cryptography
+      Describes the underlying foundations of modern cryptosystems as well as their architectures and implementations with a summary of the history of modern cryptography, the various types of ciphers that played key roles in that history, some of the mathematical techniques that comprise cryptosystems, including hash functions, a comparison of traditional symmetric encryption systems with more modern asymmetric encryption systems, the role of asymmetric systems as the foundation of public-key encryption systems, the cryptography-based protocols used in secure communications, including S-HTTP, S/MIME, SET, and SSH, steganography and its emerging role as an effective means of hiding information, and a revision of attacks on information security that are specifically targeted at cryptosystems
+      Topic 8: Implementing information security
+      Examines the elements critical to implementing the design of an information security program, including the bull's-eye model for implementing information security, a discussion of whether an organization should outsource components of its information security program, and issues of change management, program improvement, and additional planning for business continuity efforts
+      Topic 9: Information security maintenance
+      Describes the ongoing technical and administrative evaluation of the information security program that an organization must perform to maintain the security of its information systems with an exploration of ongoing risk analysis, risk evaluation, and measurement, all of which are part of risk management, special considerations needed for the varieties of vulnerability analysis in modern organizations, from Internet penetration testing to wireless network risk assessment, and the subject of digital forensics.
+Principles of Information SecurityINS3212Blockchain và ti?n ki thu?t s?      The objective of the course is to provide students with basic knowledge about Blockchain and crypto currency. Tools, knowledge and real-life project of Blockchain, Bitcoin and Ethereum will also be discussed. Students will be participating in building application using Blockchain for crypto currency.
+Blockchain and CryptocurrencyV.2Các h?c ph?n t? ch?n chuyên sâu (theo m?t trong hai chuyên ngành): 18V.2.1Công ngh? tài chính (18)47INS3032Tài chính qu?c t?      International Finance is one of the growing areas of the finance and economics curricula. Financial marketplace is truly global. No students of economics or finance can fully understand current development without some background in international finance. 
+      The subject matter of international finance consists of issues raised by the special problems of economic interaction between nations. This course will introduce the main concepts and theories of international finance and illustrates them with applications drawn from the real world. We will address a wide range of issues, including: global financial environment, foreign exchange theory and markets, foreign exchange exposure, and foreign investment decisions.
+
+International Finance48INS3085Tính toán tài chính trong qu?n tr? b?o hi?m và r?i ro tài chính      This course is about the theories of interest rates, with applications to the evaluation of cash flows, the pricing of fixed income securities and the management of bonds.  Topicsinclude: Interest Accumulation and Time Value of Money, Annuities, Spot Rates, Forward Rates and the Term Structure, Rates of Return, Loans and Costs of Borrowing, Bonds and Bond Pricing, Bond Yields and the Term Structure, Bond management, Stochastic Interest Rates.
+
+Financial Computing for Actuaries49INS3046H?c máyComputers are becoming smarter, as machine learning, a subset of AI, makes tremendous strides in simulating human thinking. Building intelligent computer systems has many applications including business analytics, robotic control, data mining, bioinformatics, etc. The objective of the course is to provide students with fundamental and modern machine learning models to deal with many real-world problems in diverse application domains.
+
+About the knowledge, students will be equipped with a broad introduction to machine learning and statistical pattern recognition. You will learn about both supervised and unsupervised learning, learning theory, and reinforcement learning. In particular, the exploration of recent applications of machine learning and the designation of algorithms for machines will be delivered. 
+Regarding skills and attitude, students have further improved their ability to think and identify real-world problems and improve their self-study and teamwork abilities.
+Machine learning50INS3259Phân tích d? li?u tài chính      The main aim of this module is to provide students with basic knowledge of financial data analysis, including high-frequency data, as well as with simple models and methods for analyzing financial data (both for mean and volatility evolutions). In particular, various approaches to volatility modeling are discussed. The module also develops in students' knowledge and skills for investigating dependence between asset returns; for assessing market risk and credit risk; as well as for gaining experience in handling financial data.  
+
+Financial data Analysis51INS3233H? th?ng thông tin cho ngân hàng      The objective of this module is to provide students with the basic principles for making and understanding the information needs of the banks including (i) technology in banks (ii) IT Infrastructure and Emerging Technologies in banking industry, (iii) Foundations of Business Intelligence: Databases and Information Management in banking industry, (iv) Securing Information Systems in banking industry, (v) Building Systems and Managing Projects, the course also provides students the skills to use MS Excel's financial functions.
+
+Information Systems for Banks 52INS3234Ð? án trong Công ngh? tài chínhThe primary course objective is to give students the capacity to understand the theory and apply, in real world situations, the techniques that have been developed in FinTech. In this course, through a series of lectures, case studies, and assessments students will explore the major areas of FinTech including, beginning with What is FinTech before turning to Money, the Future of Data Driven Finance, as well as, the core technologies driving FinTech including Blockchain, AI and Big Data. These will set the stage for understanding the FinTech landscape and ecosystem and grappling with the potential direction of future change.
+About the knowledge, students will be equipped with Payment and Emerging Technologies, Digital Finance and Alternative Finance, FinTech Regulation and RegTech, Data and Security, and the Future of Data Driven Finance. In particular, the exploration of recent applications of machine learning and the designation of algorithms for machines will be delivered. 
+Regarding skills and attitude, students have further improved their ability to think and identify real-world problems and improve their self-study and teamwork abilities.
+
+Projects in FinTechV.2.2Kinh doanh s?: (18)53INS2003Nguyên lí marketing      The main aim of this module is to provide students board instruction to marketing concepts and factors that influence marketing decision in today's global economy. 
+Principles of Marketing54INS3283Maketing s?      The objective of the course is to teach students the basic concepts for designing and understanding technical Digital Marketing. In addition to the basic knowledges, students study the basics of Digital Markting techniques and apply them deeply in the field of Marketing.
+Digital Marketing55INS3263Phân tích quy?t d?nh        Marketing      With the increasing availability of data and computing power, more and more companies are using data-driven decision-making, and data is becoming the heart of the corporate decision-making process. In this unit, you will learn the power of marketing analytics and its effectiveness in making better decisions. Working with multiple marketing metrics and models, you will develop skills to identify problems, analyze data, and develop optimal decisions for various marketing issues.
+Students should be able to gain knowledge:
+•	Identify and design appropriate research objectives, questions or hypotheses to address a specific research problem,
+•	Formulate and evaluate different research design elements and outline how they inform research practices,
+•	Analyse primary data to interpret results appropriate to the research design,
+
+Students should be able to gain attitude regarding:
+•	Capture the legal, social, and ethical issues faced by marketing researchers and determine their impact on research design
+•	Work collaboratively in diverse groups.
+Students can attain the following generic skills: Teamwork, Problem-solving, Analysis, Communication, Ability to tackle unfamiliar problems, Ability to work independently
+Marketing decision analysis56INS3067Các quy trình và công ngh? ngân hàng bán l?      The Financial Services Industry was among the early adopters of IT in delivering banking products and services, and in achieving operation efficiencies and increased revenues through new opportunities enabled by IT.
+      This course introduces the retail banking environment and architecture. It delves into some of the key processes that span the front and back office of a bank and the associated banking products that require IT solutions to enable these processes.
+      The curriculum also includes core banking as well as delivery channels such as ATM, internet and IVRS. Topics such as banking security, customer and credit analytics, emerging technologies and industry trends will also be covered.
+
+Retailing Banking Processes & Technology57INS2037H? th?ng thông tin và các quy trình kinh doanh      This course provides students with an integrative coverage of essential new technologies and information system applications, as well their impact on business models and managerial decision-making. The course will also help improve skills in analyzing the strategic role of information system, business intelligence, data base and decision making systems, identifying the needs of information within organisation in certain business contexts; developing information strategies, and applying appropriate technology and making concise recommendations.
+      
+      Business Information Systems and Processes58INS3236Ð? án trong Kinh doanh s?The primary course objective is to give students the capacity to understand the theory and apply, in real world situations, the techniques that have been developed in Digital busenesss. In this course, through a series of lectures, case studies, and assessments students will explore the major areas of Digital buseness including. These will set the stage for understanding the Digital Business landscape and ecosystem and grappling with the potential direction of future change. 
+For skills and attitudes, students will be guided in skills to handle each specific job and report results periodically, students will learn how to apply all knowledge in the learning process to complete project. In addition, the module gives students a professional and serious working attitude before graduationProjects in Digital BusinessV.3Khóa lu?n t?t nghi?p/các h?c ph?n thay th? khóa lu?n t?t nghi?p59INS4036Th?c t?p th?c t?The practical internship helps students get acquainted with the working environment, corporate culture, how to organize and manage information systems in enterprises, regulations on information security and business solutions. This course also helps students approach real industry work, thereby improving their skills in solving some technical problems, organizing information system management and writing technical reports.Internship60INS4014Ð? án t?t nghi?pEach student is assigned a specific topic by the instructor in a narrow field of expertise. Implementing the module, learners are guided to apply all the knowledge they have learned to research, calculate, and propose solutions, as well as how to organize and manage information systems in enterprises. Thereby helping learners have the thinking and skills to synthesize the specialized knowledge they have learned to apply to solve practical technical and management problems in enterprises' information systems and management. The result of this module is a student's scientific research presented in detail on a specific issue in the field of study.Graduation Project T?ng c?ng
+
+
+PH?N IV. H?CH TOÁN THU CHI TRI?N KHAI CHUONG TRÌNH
+ (Phòng TC HC & QT)
+      
+1 Ngoài các môn trong chuong trình c?a HKU (Hong Kong University), d? án có so sánh chuong trình Công ngh? tài chính và Kinh doanh k? thu?t s? v?i tru?ng RMIT c?a Úc (https://www.rmit.edu.vn/study-at-rmit/undergraduate-programs/bachelor-business-digital-business)
+2 So sánh v?i chuong trình Th?c si Công ngh? tài chính và kinh doanh s? c?a HKU (Ð?i h?c H?ng Kong) https://fbeo.fbe.hku.hk/mffintech/programme/curriculum-structure
+---------------
+
+------------------------------------------------------------
+
+---------------
+
+------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+20
+
+118
+
+

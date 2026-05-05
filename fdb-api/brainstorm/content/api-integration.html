@@ -1,0 +1,73 @@
+<div class="section">
+  <h2>Thiết kế Cơ sở dữ liệu (D1) - Cấp độ Học phần</h2>
+  <div class="subtitle">Đơn giản hóa để tập trung vào việc rà soát nhanh mức độ bao phủ tri thức</div>
+
+  <div class="mockup">
+    <div class="mockup-header">Bảng dữ liệu chuẩn (D1 SQL)</div>
+    <div class="mockup-body">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem;">
+        <thead>
+          <tr style="background: var(--bg-tertiary); text-align: left;">
+            <th style="padding: 0.5rem; border: 1px solid var(--border);">Bảng</th>
+            <th style="padding: 0.5rem; border: 1px solid var(--border);">Các trường chính</th>
+            <th style="padding: 0.5rem; border: 1px solid var(--border);">Mục tiêu</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">**Courses**</td>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">`id`, `code`, `name`, `level` (Bachelor/Master)</td>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">Lưu danh mục 2 chương trình đào tạo.</td>
+          </tr>
+          <tr>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">**Scholars**</td>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">`id`, `name`, `key_theories`</td>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">Robert Shiller, Richard Thaler, v.v.</td>
+          </tr>
+          <tr>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">**Concepts**</td>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">`id`, `scholar_id`, `name`, `description`</td>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">Nudge, Good Society, Loss Aversion...</td>
+          </tr>
+          <tr style="background: var(--selected-bg);">
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">**Mapping**</td>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">`course_id`, `concept_id`, `status` (Present/Gap)</td>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">Xác định môn nào đang thiếu khái niệm nào.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Thiết kế API (Hono + Chanfana)</h3>
+  <p>Chúng ta sẽ có các Endpoint chính để bạn thao tác dữ liệu qua Swagger/OpenAPI UI:</p>
+  <ul>
+    <li>`GET /courses`: Xem danh sách môn học và tình trạng bao phủ Đạo đức/Hành vi.</li>
+    <li>`POST /mapping`: Cập nhật tình trạng (Đánh dấu môn X đã có khái niệm Y).</li>
+    <li>`GET /gaps`: **Báo cáo tự động các lỗ hổng tri thức** (Danh sách các khái niệm chưa được đưa vào môn nào).</li>
+    <li>`POST /upload`: Tải tài liệu giáo trình lên Cloudflare R2.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h3>Câu hỏi về tính năng Báo cáo</h3>
+  <p>Khi rà soát lỗ hổng, bạn có muốn hệ thống **tự động gợi ý** học phần phù hợp nhất để đưa một khái niệm vào không (Dựa trên tên môn học hoặc từ khóa)?</p>
+  <div class="options">
+    <div class="option selected" data-choice="auto-suggest" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>Có gợi ý thông minh</h3>
+        <p>Ví dụ: Thấy khái niệm "Market Ethics", hệ thống gợi ý đưa vào môn "Triết học" hoặc "Đạo đức kinh doanh".</p>
+      </div>
+    </div>
+    <div class="option" data-choice="manual" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>Tôi tự quyết định hoàn toàn</h3>
+        <p>Tôi sẽ tự tay ánh xạ từng khái niệm vào môn học mà tôi thấy phù hợp nhất.</p>
+      </div>
+    </div>
+  </div>
+</div>

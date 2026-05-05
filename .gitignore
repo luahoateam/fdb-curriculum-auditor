@@ -1,0 +1,22 @@
+node_modules/
+.wrangler/
+.dev.vars
+package-lock.json
+*.log
+verify_cfa.md
+verify_live.js
+verify-mapping.js
+verify-benchmark.js
+verify-api.js
+temp_verify.md
+dist/
+build/
+.editorconfig
+.prettierrc
+.vscode/
+# Private memories and logs
+logs.json
+AGENTS.md
+tool-outputs/
+checkpoints/
+chats/

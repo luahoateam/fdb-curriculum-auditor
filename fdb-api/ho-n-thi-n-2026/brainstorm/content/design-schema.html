@@ -1,0 +1,66 @@
+<div class="section">
+  <h2>Thiết kế Schema Cơ sở dữ liệu (D1)</h2>
+  <div class="subtitle">Cấu trúc dữ liệu để ánh xạ tri thức từ các học giả (Shiller, Thaler...) vào chương trình FDB</div>
+
+  <div class="mockup">
+    <div class="mockup-header">Database Schema (SQL Entities)</div>
+    <div class="mockup-body">
+      <div class="cards" style="grid-template-columns: repeat(2, 1fr);">
+        <div class="card">
+          <div class="card-body">
+            <h3>1. Courses (Học phần)</h3>
+            <p>Mã HP, Tên HP, Số tín chỉ, Syllabus (Metadata).</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>2. Scholars & Books (Học giả)</h3>
+            <p>Robert Shiller (Finance & Good Society), Richard Thaler (Nudge)...</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>3. Core Concepts (Khái niệm)</h3>
+            <p>Animal Spirits, Choice Architecture, Ethics in Markets...</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>4. Knowledge_Map (Ánh xạ)</h3>
+            <p>Bảng nối: Khái niệm X -> Học phần Y (Mức độ bao phủ %, Tài liệu tham khảo).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Quy trình chuẩn hóa dữ liệu</h3>
+  <ol>
+    <li>**Bước 1:** Import Khung chương trình hiện tại (từ các file docx/txt bạn đã cung cấp) vào bảng `Courses`.</li>
+    <li>**Bước 2:** Định nghĩa các "Knowledge Pillars" (Trụ cột tri thức) từ Shiller, Thaler vào bảng `Concepts`.</li>
+    <li>**Bước 3:** Sử dụng API để đánh giá mức độ bao phủ.</li>
+  </ol>
+</div>
+
+<div class="section">
+  <h3>Câu hỏi về dữ liệu đầu vào</h3>
+  <p>Để API Chanfana có thể sinh tài liệu OpenAPI chuẩn, chúng ta cần xác định một "Học phần chuẩn" sẽ gồm những thông tin gì. Ngoài tên và mã môn, bạn có muốn lưu trữ **Chi tiết nội dung từng chương (Chapter/Weekly topics)** để ánh xạ sâu hơn không?</p>
+  <div class="options" data-multiselect="false">
+    <div class="option selected" data-choice="deep" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>Ánh xạ đến cấp độ Chương (Chapter-level)</h3>
+        <p>Chi tiết: Khái niệm "Nudge" nằm ở Chương 3 của môn Fintech.</p>
+      </div>
+    </div>
+    <div class="option" data-choice="high" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>Ánh xạ cấp độ Học phần (Course-level)</h3>
+        <p>Chỉ cần biết: Môn Fintech này có nhắc đến "Nudge" (không quan trọng ở đâu).</p>
+      </div>
+    </div>
+  </div>
+</div>

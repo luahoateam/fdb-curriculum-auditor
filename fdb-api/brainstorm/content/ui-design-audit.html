@@ -1,0 +1,54 @@
+<div class="section">
+  <h2>Thiết kế UI: Audit & Benchmark Dashboard</h2>
+  <div class="subtitle">Giao diện tập trung vào việc phát hiện và chứng minh lỗ hổng chương trình</div>
+
+  <div class="mockup">
+    <div class="mockup-header">Comparative Analysis View</div>
+    <div class="mockup-body" style="padding: 1rem;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.8rem;">
+        <thead>
+          <tr style="background: var(--bg-tertiary);">
+            <th style="padding: 0.5rem; text-align: left; border: 1px solid var(--border);">Knowledge Pillar</th>
+            <th style="padding: 0.5rem; text-align: center; border: 1px solid var(--border);">HKU (Standard)</th>
+            <th style="padding: 0.5rem; text-align: center; border: 1px solid var(--border);">FDB (Current)</th>
+            <th style="padding: 0.5rem; text-align: center; border: 1px solid var(--border);">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">Behavioral Finance Theory</td>
+            <td style="padding: 0.5rem; text-align: center; border: 1px solid var(--border);">✅ Mandatory</td>
+            <td style="padding: 0.5rem; text-align: center; border: 1px solid var(--border);">❌ Missing</td>
+            <td style="padding: 0.5rem; text-align: center; border: 1px solid var(--border); color: var(--danger); font-weight: bold;">CRITICAL GAP</td>
+          </tr>
+          <tr>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">Ethics in Good Society</td>
+            <td style="padding: 0.5rem; text-align: center; border: 1px solid var(--border);">✅ Integrated</td>
+            <td style="padding: 0.5rem; text-align: center; border: 1px solid var(--border);">⚠️ General only</td>
+            <td style="padding: 0.5rem; text-align: center; border: 1px solid var(--border); color: var(--warning);">WEAK COVERAGE</td>
+          </tr>
+          <tr>
+            <td style="padding: 0.5rem; border: 1px solid var(--border);">Cognitive Biases (Kahneman)</td>
+            <td style="padding: 0.5rem; text-align: center; border: 1px solid var(--border);">✅ Core</td>
+            <td style="padding: 0.5rem; text-align: center; border: 1px solid var(--border);">❌ Missing</td>
+            <td style="padding: 0.5rem; text-align: center; border: 1px solid var(--border); color: var(--danger); font-weight: bold;">CRITICAL GAP</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Chi tiết các Module UI</h3>
+  <ul>
+    <li>**The "Wall of Gaps":** Một danh sách các khái niệm (như Nudge, Animal Spirits) đang bị "mồ côi" (không thuộc môn học nào). Mỗi khái niệm sẽ có link dẫn đến tóm tắt sách của Shiller/Thaler để làm bằng chứng.</li>
+    <li>**Course Audit Detail:** Khi chọn một môn học (ví dụ: *Economic Analysis*), UI sẽ hiển thị: "Dựa trên mô tả, môn này chỉ chứa 10% nội dung về hành vi, HKU dạy nội dung này 40%".</li>
+    <li>**Evidence Explorer:** Cửa sổ xem file giáo trình gốc (R2) đặt cạnh bản đồ đối chiếu để bạn có thể trích dẫn trực tiếp (Copy-Paste) vào hồ sơ ý kiến.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h3>Câu hỏi cho bạn</h3>
+  <p>Ngoài chương trình của **HKU (Đại học Hồng Kông)** mà tôi thấy trong tài liệu, bạn có muốn đối chiếu thêm với khung chương trình nào khác (ví dụ: **RMIT** hoặc một bộ chuẩn đạo đức của **CFA**) không?</p>
+</div>

@@ -1,0 +1,42 @@
+<div class="section">
+  <h2>Phần 2: Thiết kế Dữ liệu & API</h2>
+  <div class="subtitle">Chi tiết Schema D1 và các cổng kết nối (Endpoints)</div>
+
+  <div class="split">
+    <div class="section">
+      <div class="label">D1 SQL SCHEMA</div>
+      <div style="background: var(--bg-secondary); padding: 1rem; border-radius: 8px; border: 1px solid var(--border); font-family: monospace; font-size: 0.75rem;">
+        <p>-- Danh mục học phần</p>
+        <p>**courses** (id, code, name, credit, program_type)</p>
+        <p>-- Danh mục học giả</p>
+        <p>**scholars** (id, name, bio_link)</p>
+        <p>-- Danh mục khái niệm</p>
+        <p>**concepts** (id, scholar_id, name, description)</p>
+        <p>-- Ánh xạ tri thức & Lỗ hổng</p>
+        <p>**knowledge_maps** (id, course_id, concept_id, status, evidence_link)</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="label">API ENDPOINTS (Chanfana)</div>
+      <div style="background: var(--bg-secondary); padding: 1rem; border-radius: 8px; border: 1px solid var(--border); font-size: 0.85rem;">
+        <ul style="list-style: none; padding: 0;">
+          <li style="margin-bottom: 0.5rem;"><span style="color: var(--success); font-weight: bold;">GET</span> `/courses` - Danh sách môn & tình trạng rà soát</li>
+          <li style="margin-bottom: 0.5rem;"><span style="color: var(--accent); font-weight: bold;">POST</span> `/scholars` - Thêm học giả mới</li>
+          <li style="margin-bottom: 0.5rem;"><span style="color: var(--accent); font-weight: bold;">POST</span> `/concepts` - Thêm khái niệm (Nudge, Animal Spirits...)</li>
+          <li style="margin-bottom: 0.5rem;"><span style="color: var(--warning); font-weight: bold;">PUT</span> `/mapping` - Cập nhật ánh xạ (Đánh dấu môn có khái niệm)</li>
+          <li style="margin-bottom: 0.5rem;"><span style="color: var(--success); font-weight: bold;">GET</span> `/reports/gaps` - **XUẤT BÁO CÁO LỖ HỔNG**</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="mockup" style="margin-top: 2rem;">
+    <div class="mockup-header">Logic Gợi ý Thông minh (Sơ đồ tư duy)</div>
+    <div class="mock-content" style="background: var(--bg-secondary); border-radius: 8px; font-size: 0.85rem;">
+      Khi bạn thêm một khái niệm mới (ví dụ: "Financial Ethics"), hệ thống sẽ thực hiện lệnh SQL:
+      <code>SELECT name FROM courses WHERE name LIKE '%Ethics%' OR name LIKE '%Philosophy%'</code>
+      để gợi ý môn học phù hợp nhất cho bạn.
+    </div>
+  </div>
+</div>
